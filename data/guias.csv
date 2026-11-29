@@ -1,41 +1,41 @@
 slug,page_id,titulo,lugares
-gimnasios-acapulco,27480,Gimnasios en Acapulco,172
+gimnasios-acapulco,27480,Gimnasios en Acapulco,171
 baile-fitness-acapulco,46919,Baile fitness en Acapulco,22
 box-acapulco,46920,Box en Acapulco,15
 combate-acapulco,46921,Combate en Acapulco,17
-funcional-acapulco,38699,Funcional en Acapulco,6
+funcional-acapulco,38699,Funcional en Acapulco,7
 natacion-acapulco,46922,Natación en Acapulco,12
 pilates-mat-acapulco,46923,Pilates mat en Acapulco,6
 suplementos-acapulco,46924,Suplementos en Acapulco,11
 taekwondo-acapulco,46925,Taekwondo en Acapulco,6
 yoga-acapulco,46926,Yoga en Acapulco,6
-totalpass-acapulco,40045,Dónde usar TotalPass en Acapulco,12
+totalpass-acapulco,40045,Dónde usar TotalPass en Acapulco,13
 fitpass-acapulco,40046,Dónde usar Fitpass en Acapulco,7
-gimnasios-aguascalientes,27482,Gimnasios en Aguascalientes,354
-baile-fitness-aguascalientes,27484,Baile fitness en Aguascalientes,66
-ballet-aguascalientes,46927,Ballet en Aguascalientes,7
-barre-aguascalientes,27485,Barre en Aguascalientes,12
+gimnasios-aguascalientes,27482,Gimnasios en Aguascalientes,357
+baile-fitness-aguascalientes,27484,Baile fitness en Aguascalientes,67
+ballet-aguascalientes,46927,Ballet en Aguascalientes,8
+barre-aguascalientes,27485,Barre en Aguascalientes,13
 box-aguascalientes,27487,Box en Aguascalientes,47
 combate-aguascalientes,27488,Combate en Aguascalientes,34
 crossfit-aguascalientes,27489,CrossFit en Aguascalientes,18
 funcional-aguascalientes,27491,Funcional en Aguascalientes,30
 hyrox-aguascalientes,27492,HYROX en Aguascalientes,9
-indoor-cycling-aguascalientes,27494,Indoor cycling en Aguascalientes,34
+indoor-cycling-aguascalientes,27494,Indoor cycling en Aguascalientes,35
 karate-aguascalientes,46928,Karate en Aguascalientes,10
 kickboxing-aguascalientes,46929,Kickboxing en Aguascalientes,6
-natacion-aguascalientes,27495,Natación en Aguascalientes,35
+natacion-aguascalientes,27495,Natación en Aguascalientes,36
 pilates-mat-aguascalientes,27497,Pilates mat en Aguascalientes,48
 pilates-reformer-aguascalientes,46930,Pilates reformer en Aguascalientes,13
 pole-fitness-aguascalientes,27498,Pole fitness en Aguascalientes,10
 ropa-deportiva-aguascalientes,46931,Ropa deportiva en Aguascalientes,14
-suplementos-aguascalientes,46932,Suplementos en Aguascalientes,15
+suplementos-aguascalientes,46932,Suplementos en Aguascalientes,16
 taekwondo-aguascalientes,46933,Taekwondo en Aguascalientes,10
 tenis-aguascalientes,46934,Tenis en Aguascalientes,6
-yoga-aguascalientes,27499,Yoga en Aguascalientes,41
+yoga-aguascalientes,27499,Yoga en Aguascalientes,42
 zumba-aguascalientes,27500,Zumba en Aguascalientes,11
-totalpass-aguascalientes,40047,Dónde usar TotalPass en Aguascalientes,91
+totalpass-aguascalientes,40047,Dónde usar TotalPass en Aguascalientes,96
 totalpass-cadereyta,40048,Dónde usar TotalPass en Cadereyta,13
-gimnasios-cancun,27501,Gimnasios en Cancún,209
+gimnasios-cancun,27501,Gimnasios en Cancún,210
 baile-fitness-cancun,27502,Baile fitness en Cancún,22
 barre-cancun,27503,Barre en Cancún,13
 box-cancun,27504,Box en Cancún,44
@@ -53,18 +53,19 @@ ropa-deportiva-cancun,46939,Ropa deportiva en Cancún,22
 suplementos-cancun,46940,Suplementos en Cancún,12
 yoga-cancun,27512,Yoga en Cancún,29
 zumba-cancun,27513,Zumba en Cancún,7
-totalpass-cancun,40049,Dónde usar TotalPass en Cancún,48
+totalpass-cancun,40049,Dónde usar TotalPass en Cancún,49
 fitpass-cancun,40050,Dónde usar Fitpass en Cancún,69
-gimnasios-celaya,27514,Gimnasios en Celaya,15
-funcional-celaya,27516,Funcional en Celaya,12
+gimnasios-celaya,27514,Gimnasios en Celaya,12
+funcional-celaya,27516,Funcional en Celaya,13
+pilates-mat-celaya,38700,Pilates mat en Celaya,6
 totalpass-celaya,40051,Dónde usar TotalPass en Celaya,32
-gimnasios-chihuahua,27517,Gimnasios en Chihuahua,281
+gimnasios-chihuahua,27517,Gimnasios en Chihuahua,284
 baile-fitness-chihuahua,46941,Baile fitness en Chihuahua,60
 barre-chihuahua,46942,Barre en Chihuahua,6
 box-chihuahua,27518,Box en Chihuahua,35
 combate-chihuahua,46943,Combate en Chihuahua,36
 crossfit-chihuahua,46944,CrossFit en Chihuahua,11
-funcional-chihuahua,27519,Funcional en Chihuahua,10
+funcional-chihuahua,27519,Funcional en Chihuahua,11
 indoor-cycling-chihuahua,27520,Indoor cycling en Chihuahua,14
 jiu-jitsu-brasileno-chihuahua,46945,Jiu-jitsu brasileño en Chihuahua,9
 karate-chihuahua,46946,Karate en Chihuahua,10
@@ -75,13 +76,13 @@ ropa-deportiva-chihuahua,46948,Ropa deportiva en Chihuahua,20
 suplementos-chihuahua,46949,Suplementos en Chihuahua,11
 tenis-chihuahua,46950,Tenis en Chihuahua,7
 yoga-chihuahua,38701,Yoga en Chihuahua,30
-totalpass-chihuahua,40052,Dónde usar TotalPass en Chihuahua,49
-gimnasios-ciudad-juarez,27524,Gimnasios en Ciudad Juárez,299
-baile-fitness-ciudad-juarez,40196,Baile fitness en Ciudad Juárez,42
-box-ciudad-juarez,27525,Box en Ciudad Juárez,29
+totalpass-chihuahua,40052,Dónde usar TotalPass en Chihuahua,52
+gimnasios-ciudad-juarez,27524,Gimnasios en Ciudad Juárez,300
+baile-fitness-ciudad-juarez,40196,Baile fitness en Ciudad Juárez,43
+box-ciudad-juarez,27525,Box en Ciudad Juárez,28
 combate-ciudad-juarez,40197,Combate en Ciudad Juárez,22
 crossfit-ciudad-juarez,40198,CrossFit en Ciudad Juárez,7
-indoor-cycling-ciudad-juarez,40199,Indoor cycling en Ciudad Juárez,12
+indoor-cycling-ciudad-juarez,40199,Indoor cycling en Ciudad Juárez,13
 karate-ciudad-juarez,40200,Karate en Ciudad Juárez,7
 mma-ciudad-juarez,40201,MMA en Ciudad Juárez,9
 natacion-ciudad-juarez,27527,Natación en Ciudad Juárez,19
@@ -91,35 +92,49 @@ suplementos-ciudad-juarez,27528,Suplementos en Ciudad Juárez,14
 taekwondo-ciudad-juarez,40204,Taekwondo en Ciudad Juárez,17
 yoga-ciudad-juarez,40205,Yoga en Ciudad Juárez,9
 zumba-ciudad-juarez,27529,Zumba en Ciudad Juárez,16
-totalpass-ciudad-juarez,40053,Dónde usar TotalPass en Ciudad Juárez,11
+totalpass-ciudad-juarez,40053,Dónde usar TotalPass en Ciudad Juárez,13
 gimnasios-ciudad-obregon,27530,Gimnasios en Ciudad Obregón,10
-funcional-ciudad-obregon,27531,Funcional en Ciudad Obregón,7
-totalpass-ciudad-obregon,40054,Dónde usar TotalPass en Ciudad Obregón,17
-gimnasios-ciudad-del-carmen,27532,Gimnasios en Ciudad del Carmen,8
+funcional-ciudad-obregon,27531,Funcional en Ciudad Obregón,8
+totalpass-ciudad-obregon,40054,Dónde usar TotalPass en Ciudad Obregón,18
+gimnasios-ciudad-del-carmen,27532,Gimnasios en Ciudad del Carmen,9
 totalpass-ciudad-del-carmen,40055,Dónde usar TotalPass en Ciudad del Carmen,13
-gimnasios-coatzacoalcos,27533,Gimnasios en Coatzacoalcos,140
-baile-fitness-coatzacoalcos,27534,Baile fitness en Coatzacoalcos,9
-zumba-coatzacoalcos,27535,Zumba en Coatzacoalcos,15
-totalpass-coatzacoalcos,40056,Dónde usar TotalPass en Coatzacoalcos,9
-gimnasios-colima,27536,Gimnasios en Colima,8
-funcional-colima,27537,Funcional en Colima,6
-totalpass-colima,40057,Dónde usar TotalPass en Colima,18
-gimnasios-cuautitlan-izcalli,27540,Gimnasios en Cuautitlán Izcalli,1220
-baile-fitness-cuautitlan-izcalli,27541,Baile fitness en Cuautitlán Izcalli,280
+gimnasios-coatzacoalcos,27533,Gimnasios en Coatzacoalcos,240
+baile-fitness-coatzacoalcos,27534,Baile fitness en Coatzacoalcos,44
+ballet-coatzacoalcos,48132,Ballet en Coatzacoalcos,8
+box-coatzacoalcos,48133,Box en Coatzacoalcos,23
+combate-coatzacoalcos,48134,Combate en Coatzacoalcos,33
+crossfit-coatzacoalcos,48135,CrossFit en Coatzacoalcos,11
+funcional-coatzacoalcos,48136,Funcional en Coatzacoalcos,7
+indoor-cycling-coatzacoalcos,48137,Indoor cycling en Coatzacoalcos,7
+mma-coatzacoalcos,48138,MMA en Coatzacoalcos,8
+natacion-coatzacoalcos,48139,Natación en Coatzacoalcos,33
+pilates-mat-coatzacoalcos,48140,Pilates mat en Coatzacoalcos,7
+ropa-deportiva-coatzacoalcos,48141,Ropa deportiva en Coatzacoalcos,7
+suplementos-coatzacoalcos,48142,Suplementos en Coatzacoalcos,13
+taekwondo-coatzacoalcos,48143,Taekwondo en Coatzacoalcos,14
+tenis-coatzacoalcos,48144,Tenis en Coatzacoalcos,8
+yoga-coatzacoalcos,48145,Yoga en Coatzacoalcos,14
+zumba-coatzacoalcos,27535,Zumba en Coatzacoalcos,16
+totalpass-coatzacoalcos,40056,Dónde usar TotalPass en Coatzacoalcos,13
+gimnasios-colima,27536,Gimnasios en Colima,11
+funcional-colima,27537,Funcional en Colima,10
+pilates-mat-colima,27539,Pilates mat en Colima,6
+totalpass-colima,40057,Dónde usar TotalPass en Colima,22
+gimnasios-cuautitlan-izcalli,27540,Gimnasios en Cuautitlán Izcalli,1222
+baile-fitness-cuautitlan-izcalli,27541,Baile fitness en Cuautitlán Izcalli,279
 ballet-cuautitlan-izcalli,35738,Ballet en Cuautitlán Izcalli,26
 barre-cuautitlan-izcalli,27542,Barre en Cuautitlán Izcalli,28
 boulder-cuautitlan-izcalli,38703,Boulder en Cuautitlán Izcalli,8
 box-cuautitlan-izcalli,27543,Box en Cuautitlán Izcalli,203
-combate-cuautitlan-izcalli,27545,Combate en Cuautitlán Izcalli,199
+combate-cuautitlan-izcalli,27545,Combate en Cuautitlán Izcalli,198
 crossfit-cuautitlan-izcalli,27546,CrossFit en Cuautitlán Izcalli,46
 funcional-cuautitlan-izcalli,27548,Funcional en Cuautitlán Izcalli,43
 hiit-cuautitlan-izcalli,27549,HIIT en Cuautitlán Izcalli,9
 hyrox-cuautitlan-izcalli,27550,HYROX en Cuautitlán Izcalli,9
-indoor-cycling-cuautitlan-izcalli,27551,Indoor cycling en Cuautitlán Izcalli,52
-infantil-cuautitlan-izcalli,35739,Infantil en Cuautitlán Izcalli,6
+indoor-cycling-cuautitlan-izcalli,27551,Indoor cycling en Cuautitlán Izcalli,51
 karate-cuautitlan-izcalli,35740,Karate en Cuautitlán Izcalli,71
 kickboxing-cuautitlan-izcalli,35741,Kickboxing en Cuautitlán Izcalli,28
-mma-cuautitlan-izcalli,27552,MMA en Cuautitlán Izcalli,25
+mma-cuautitlan-izcalli,27552,MMA en Cuautitlán Izcalli,24
 muay-thai-cuautitlan-izcalli,35742,Muay thai en Cuautitlán Izcalli,8
 natacion-cuautitlan-izcalli,27553,Natación en Cuautitlán Izcalli,89
 pilates-mat-cuautitlan-izcalli,27555,Pilates mat en Cuautitlán Izcalli,85
@@ -129,14 +144,14 @@ rehabilitacion-cuautitlan-izcalli,31339,Rehabilitación en Cuautitlán Izcalli,1
 ropa-deportiva-cuautitlan-izcalli,35743,Ropa deportiva en Cuautitlán Izcalli,43
 suplementos-cuautitlan-izcalli,35744,Suplementos en Cuautitlán Izcalli,58
 taekwondo-cuautitlan-izcalli,35745,Taekwondo en Cuautitlán Izcalli,84
-tenis-cuautitlan-izcalli,35746,Tenis en Cuautitlán Izcalli,7
+tenis-cuautitlan-izcalli,35746,Tenis en Cuautitlán Izcalli,8
 yoga-cuautitlan-izcalli,27559,Yoga en Cuautitlán Izcalli,78
 zumba-cuautitlan-izcalli,27560,Zumba en Cuautitlán Izcalli,53
 totalpass-cuautitlan-izcalli,40058,Dónde usar TotalPass en Cuautitlán Izcalli,282
 wellhub-cuautitlan-izcalli,40059,Dónde usar Wellhub en Cuautitlán Izcalli,37
 fitpass-cuautitlan-izcalli,40060,Dónde usar Fitpass en Cuautitlán Izcalli,95
 gimnasios-cuernavaca,27561,Gimnasios en Cuernavaca,332
-baile-fitness-cuernavaca,27563,Baile fitness en Cuernavaca,72
+baile-fitness-cuernavaca,27563,Baile fitness en Cuernavaca,73
 ballet-cuernavaca,46951,Ballet en Cuernavaca,7
 barre-cuernavaca,27564,Barre en Cuernavaca,7
 box-cuernavaca,27566,Box en Cuernavaca,45
@@ -159,12 +174,12 @@ yoga-cuernavaca,27576,Yoga en Cuernavaca,40
 zumba-cuernavaca,27577,Zumba en Cuernavaca,16
 totalpass-cuernavaca,40061,Dónde usar TotalPass en Cuernavaca,80
 fitpass-cuernavaca,40062,Dónde usar Fitpass en Cuernavaca,47
-gimnasios-culiacan,27578,Gimnasios en Culiacán,265
+gimnasios-culiacan,27578,Gimnasios en Culiacán,266
 baile-fitness-culiacan,27579,Baile fitness en Culiacán,53
 box-culiacan,27580,Box en Culiacán,35
 combate-culiacan,46959,Combate en Culiacán,20
 crossfit-culiacan,46960,CrossFit en Culiacán,10
-funcional-culiacan,27581,Funcional en Culiacán,8
+funcional-culiacan,27581,Funcional en Culiacán,9
 indoor-cycling-culiacan,27582,Indoor cycling en Culiacán,23
 jazz-culiacan,46961,Jazz en Culiacán,6
 karate-culiacan,46962,Karate en Culiacán,7
@@ -174,33 +189,38 @@ ropa-deportiva-culiacan,46964,Ropa deportiva en Culiacán,23
 taekwondo-culiacan,46965,Taekwondo en Culiacán,9
 tenis-culiacan,46966,Tenis en Culiacán,8
 yoga-culiacan,46967,Yoga en Culiacán,24
-totalpass-culiacan,40063,Dónde usar TotalPass en Culiacán,35
-gimnasios-cordoba,27585,Gimnasios en Córdoba,204
-baile-fitness-cordoba,27586,Baile fitness en Córdoba,27
-box-cordoba,27587,Box en Córdoba,10
-combate-cordoba,46968,Combate en Córdoba,16
-crossfit-cordoba,27588,CrossFit en Córdoba,11
-indoor-cycling-cordoba,46969,Indoor cycling en Córdoba,9
-natacion-cordoba,46970,Natación en Córdoba,9
-pilates-mat-cordoba,46971,Pilates mat en Córdoba,12
-ropa-deportiva-cordoba,46972,Ropa deportiva en Córdoba,8
-suplementos-cordoba,46973,Suplementos en Córdoba,6
-taekwondo-cordoba,46974,Taekwondo en Córdoba,11
+totalpass-culiacan,40063,Dónde usar TotalPass en Culiacán,38
+gimnasios-cordoba,27585,Gimnasios en Córdoba,293
+baile-fitness-cordoba,27586,Baile fitness en Córdoba,62
+ballet-cordoba,48146,Ballet en Córdoba,8
+boulder-cordoba,48147,Boulder en Córdoba,9
+box-cordoba,27587,Box en Córdoba,37
+combate-cordoba,46968,Combate en Córdoba,49
+crossfit-cordoba,27588,CrossFit en Córdoba,18
+indoor-cycling-cordoba,46969,Indoor cycling en Córdoba,15
+karate-cordoba,48148,Karate en Córdoba,8
+mma-cordoba,48149,MMA en Córdoba,8
+natacion-cordoba,46970,Natación en Córdoba,22
+pilates-mat-cordoba,46971,Pilates mat en Córdoba,18
+ropa-deportiva-cordoba,46972,Ropa deportiva en Córdoba,20
+suplementos-cordoba,46973,Suplementos en Córdoba,20
+taekwondo-cordoba,46974,Taekwondo en Córdoba,27
 tenis-cordoba,27589,Tenis en Córdoba,11
-yoga-cordoba,46975,Yoga en Córdoba,11
+yoga-cordoba,46975,Yoga en Córdoba,21
 zumba-cordoba,27590,Zumba en Córdoba,10
-totalpass-cordoba,40064,Dónde usar TotalPass en Córdoba,18
-gimnasios-durango,27591,Gimnasios en Durango,9
-totalpass-durango,40065,Dónde usar TotalPass en Durango,15
-gimnasios-ecatepec,27594,"Gimnasios en Edomex, zona conurbada",1802
-baile-fitness-ecatepec,27596,"Baile fitness en Edomex, zona conurbada",417
+totalpass-cordoba,40064,Dónde usar TotalPass en Córdoba,29
+gimnasios-durango,27591,Gimnasios en Durango,12
+funcional-durango,27593,Funcional en Durango,7
+totalpass-durango,40065,Dónde usar TotalPass en Durango,20
+gimnasios-ecatepec,27594,"Gimnasios en Edomex, zona conurbada",1804
+baile-fitness-ecatepec,27596,"Baile fitness en Edomex, zona conurbada",416
 ballet-ecatepec,31341,"Ballet en Edomex, zona conurbada",25
-barre-ecatepec,27597,"Barre en Edomex, zona conurbada",57
+barre-ecatepec,27597,"Barre en Edomex, zona conurbada",59
 boulder-ecatepec,31342,"Boulder en Edomex, zona conurbada",14
-box-ecatepec,27598,"Box en Edomex, zona conurbada",331
+box-ecatepec,27598,"Box en Edomex, zona conurbada",333
 combate-ecatepec,27600,"Combate en Edomex, zona conurbada",245
-crossfit-ecatepec,27601,"CrossFit en Edomex, zona conurbada",133
-ems-ecatepec,31343,"EMS en Edomex, zona conurbada",8
+crossfit-ecatepec,27601,"CrossFit en Edomex, zona conurbada",134
+ems-ecatepec,31343,"EMS en Edomex, zona conurbada",6
 funcional-ecatepec,27602,"Funcional en Edomex, zona conurbada",74
 hiit-ecatepec,27603,"HIIT en Edomex, zona conurbada",6
 hyrox-ecatepec,27604,"HYROX en Edomex, zona conurbada",19
@@ -223,27 +243,29 @@ suplementos-ecatepec,31350,"Suplementos en Edomex, zona conurbada",116
 taekwondo-ecatepec,31351,"Taekwondo en Edomex, zona conurbada",99
 telas-y-danza-aerea-ecatepec,31352,"Telas y danza aérea en Edomex, zona conurbada",8
 tenis-ecatepec,31353,"Tenis en Edomex, zona conurbada",7
-yoga-ecatepec,27615,"Yoga en Edomex, zona conurbada",155
+yoga-ecatepec,27615,"Yoga en Edomex, zona conurbada",157
 zumba-ecatepec,27616,"Zumba en Edomex, zona conurbada",133
 gimnasios-con-alberca-ecatepec,40066,"Gimnasios con alberca en Edomex, zona conurbada",23
 reserva-en-linea-ecatepec,42774,"Clases con reserva en línea en Edomex, zona conurbada",6
-totalpass-ecatepec,40067,"Dónde usar TotalPass en Edomex, zona conurbada",557
+totalpass-ecatepec,40067,"Dónde usar TotalPass en Edomex, zona conurbada",558
 wellhub-ecatepec,40068,"Dónde usar Wellhub en Edomex, zona conurbada",77
 fitpass-ecatepec,40069,"Dónde usar Fitpass en Edomex, zona conurbada",202
-totalpass-ensenada,40070,Dónde usar TotalPass en Ensenada,7
-gimnasios-guadalupe,27618,Gimnasios en Guadalupe,12
-totalpass-guadalupe,40072,Dónde usar TotalPass en Guadalupe,22
-gimnasios-hermosillo,27620,Gimnasios en Hermosillo,234
-baile-fitness-hermosillo,27622,Baile fitness en Hermosillo,54
+gimnasios-ensenada,27617,Gimnasios en Ensenada,6
+totalpass-ensenada,40070,Dónde usar TotalPass en Ensenada,8
+gimnasios-guadalupe,27618,Gimnasios en Guadalupe,14
+pilates-mat-guadalupe,48150,Pilates mat en Guadalupe,7
+totalpass-guadalupe,40072,Dónde usar TotalPass en Guadalupe,28
+gimnasios-hermosillo,27620,Gimnasios en Hermosillo,237
+baile-fitness-hermosillo,27622,Baile fitness en Hermosillo,56
 ballet-hermosillo,46976,Ballet en Hermosillo,7
 barre-hermosillo,27623,Barre en Hermosillo,8
 box-hermosillo,27624,Box en Hermosillo,31
 calistenia-hermosillo,27625,Calistenia en Hermosillo,9
 combate-hermosillo,46977,Combate en Hermosillo,27
 crossfit-hermosillo,27626,CrossFit en Hermosillo,10
-funcional-hermosillo,27627,Funcional en Hermosillo,33
-hiit-hermosillo,27628,HIIT en Hermosillo,17
-indoor-cycling-hermosillo,27629,Indoor cycling en Hermosillo,12
+funcional-hermosillo,27627,Funcional en Hermosillo,34
+hiit-hermosillo,27628,HIIT en Hermosillo,18
+indoor-cycling-hermosillo,27629,Indoor cycling en Hermosillo,13
 mma-hermosillo,46978,MMA en Hermosillo,8
 natacion-hermosillo,46979,Natación en Hermosillo,16
 pilates-mat-hermosillo,27630,Pilates mat en Hermosillo,42
@@ -252,35 +274,47 @@ ropa-deportiva-hermosillo,46980,Ropa deportiva en Hermosillo,16
 suplementos-hermosillo,46981,Suplementos en Hermosillo,15
 taekwondo-hermosillo,46982,Taekwondo en Hermosillo,15
 tenis-hermosillo,46983,Tenis en Hermosillo,7
-yoga-hermosillo,27631,Yoga en Hermosillo,46
-totalpass-hermosillo,40073,Dónde usar TotalPass en Hermosillo,103
-gimnasios-huixquilucan,27632,Gimnasios en Huixquilucan,22
-barre-huixquilucan,27634,Barre en Huixquilucan,11
-funcional-huixquilucan,27635,Funcional en Huixquilucan,13
+yoga-hermosillo,27631,Yoga en Hermosillo,45
+totalpass-hermosillo,40073,Dónde usar TotalPass en Hermosillo,107
+gimnasios-huixquilucan,27632,Gimnasios en Huixquilucan,24
+baile-fitness-huixquilucan,27633,Baile fitness en Huixquilucan,6
+barre-huixquilucan,27634,Barre en Huixquilucan,12
+funcional-huixquilucan,27635,Funcional en Huixquilucan,14
 pilates-mat-huixquilucan,27637,Pilates mat en Huixquilucan,11
 yoga-huixquilucan,27640,Yoga en Huixquilucan,11
-totalpass-huixquilucan,40074,Dónde usar TotalPass en Huixquilucan,45
-fitpass-huixquilucan,40075,Dónde usar Fitpass en Huixquilucan,23
-gimnasios-irapuato,27641,Gimnasios en Irapuato,218
-baile-fitness-irapuato,27643,Baile fitness en Irapuato,6
-box-irapuato,27644,Box en Irapuato,9
-crossfit-irapuato,27645,CrossFit en Irapuato,16
+totalpass-huixquilucan,40074,Dónde usar TotalPass en Huixquilucan,48
+fitpass-huixquilucan,40075,Dónde usar Fitpass en Huixquilucan,25
+gimnasios-irapuato,27641,Gimnasios en Irapuato,303
+baile-fitness-irapuato,27643,Baile fitness en Irapuato,31
+ballet-irapuato,48151,Ballet en Irapuato,6
+box-irapuato,27644,Box en Irapuato,35
+combate-irapuato,48152,Combate en Irapuato,40
+crossfit-irapuato,27645,CrossFit en Irapuato,34
 funcional-irapuato,27646,Funcional en Irapuato,15
-zumba-irapuato,27648,Zumba en Irapuato,13
-totalpass-irapuato,40076,Dónde usar TotalPass en Irapuato,21
+karate-irapuato,48153,Karate en Irapuato,11
+mma-irapuato,48154,MMA en Irapuato,8
+natacion-irapuato,48155,Natación en Irapuato,22
+pilates-mat-irapuato,48156,Pilates mat en Irapuato,16
+pilates-reformer-irapuato,48157,Pilates reformer en Irapuato,6
+ropa-deportiva-irapuato,48158,Ropa deportiva en Irapuato,11
+suplementos-irapuato,48159,Suplementos en Irapuato,13
+taekwondo-irapuato,48160,Taekwondo en Irapuato,18
+yoga-irapuato,48161,Yoga en Irapuato,20
+zumba-irapuato,27648,Zumba en Irapuato,14
+totalpass-irapuato,40076,Dónde usar TotalPass en Irapuato,29
 gimnasios-la-paz,27649,Gimnasios en La Paz,6
 totalpass-la-paz,40077,Dónde usar TotalPass en La Paz,8
 gimnasios-la-piedad,27650,Gimnasios en La Piedad,6
-totalpass-la-piedad,40078,Dónde usar TotalPass en La Piedad,6
-gimnasios-leon,27651,Gimnasios en León,537
+totalpass-la-piedad,40078,Dónde usar TotalPass en La Piedad,7
+gimnasios-leon,27651,Gimnasios en León,534
 baile-fitness-leon,27652,Baile fitness en León,68
 ballet-leon,40079,Ballet en León,13
 barre-leon,27653,Barre en León,15
 box-leon,27654,Box en León,67
-calistenia-leon,31354,Calistenia en León,7
+calistenia-leon,31354,Calistenia en León,6
 combate-leon,40080,Combate en León,36
-crossfit-leon,27655,CrossFit en León,33
-funcional-leon,27656,Funcional en León,37
+crossfit-leon,27655,CrossFit en León,31
+funcional-leon,27656,Funcional en León,33
 indoor-cycling-leon,27658,Indoor cycling en León,22
 mma-leon,40081,MMA en León,11
 muay-thai-leon,40082,Muay thai en León,6
@@ -291,47 +325,48 @@ rehabilitacion-leon,31355,Rehabilitación en León,13
 ropa-deportiva-leon,40084,Ropa deportiva en León,23
 suplementos-leon,40085,Suplementos en León,35
 taekwondo-leon,40086,Taekwondo en León,11
-yoga-leon,27661,Yoga en León,59
+yoga-leon,27661,Yoga en León,60
 zumba-leon,27662,Zumba en León,42
 gimnasios-con-alberca-leon,40087,Gimnasios con alberca en León,6
-totalpass-leon,40088,Dónde usar TotalPass en León,145
-wellhub-leon,40089,Dónde usar Wellhub en León,9
-fitpass-leon,40090,Dónde usar Fitpass en León,32
+totalpass-leon,40088,Dónde usar TotalPass en León,141
+wellhub-leon,40089,Dónde usar Wellhub en León,8
+fitpass-leon,40090,Dónde usar Fitpass en León,31
 gimnasios-los-cabos,27663,Gimnasios en Los Cabos,10
 barre-los-cabos,27664,Barre en Los Cabos,7
 pilates-mat-los-cabos,27665,Pilates mat en Los Cabos,7
 yoga-los-cabos,27666,Yoga en Los Cabos,8
 totalpass-los-cabos,40091,Dónde usar TotalPass en Los Cabos,18
-fitpass-los-cabos,40092,Dónde usar Fitpass en Los Cabos,10
+fitpass-los-cabos,40092,Dónde usar Fitpass en Los Cabos,11
 gimnasios-los-mochis,27667,Gimnasios en Los Mochis,9
-totalpass-los-mochis,40093,Dónde usar TotalPass en Los Mochis,12
-gimnasios-mazatlan,27668,Gimnasios en Mazatlán,13
-totalpass-mazatlan,40095,Dónde usar TotalPass en Mazatlán,14
-gimnasios-mexicali,27670,Gimnasios en Mexicali,226
+totalpass-los-mochis,40093,Dónde usar TotalPass en Los Mochis,13
+gimnasios-mazatlan,27668,Gimnasios en Mazatlán,17
+funcional-mazatlan,27669,Funcional en Mazatlán,7
+totalpass-mazatlan,40095,Dónde usar TotalPass en Mazatlán,18
+gimnasios-mexicali,27670,Gimnasios en Mexicali,228
 baile-fitness-mexicali,42775,Baile fitness en Mexicali,46
 box-mexicali,27671,Box en Mexicali,47
 combate-mexicali,42776,Combate en Mexicali,31
-funcional-mexicali,27672,Funcional en Mexicali,9
+funcional-mexicali,27672,Funcional en Mexicali,10
 indoor-cycling-mexicali,42777,Indoor cycling en Mexicali,9
 natacion-mexicali,42778,Natación en Mexicali,26
 pilates-mat-mexicali,27673,Pilates mat en Mexicali,29
 suplementos-mexicali,42779,Suplementos en Mexicali,20
 yoga-mexicali,42780,Yoga en Mexicali,34
-totalpass-mexicali,40096,Dónde usar TotalPass en Mexicali,31
+totalpass-mexicali,40096,Dónde usar TotalPass en Mexicali,33
 totalpass-monclova,40097,Dónde usar TotalPass en Monclova,8
-gimnasios-monterrey,27674,Gimnasios en Monterrey,1364
+gimnasios-monterrey,27674,Gimnasios en Monterrey,1367
 baile-fitness-monterrey,27675,Baile fitness en Monterrey,254
 ballet-monterrey,27677,Ballet en Monterrey,18
-barre-monterrey,27678,Barre en Monterrey,70
+barre-monterrey,27678,Barre en Monterrey,71
 boulder-monterrey,35748,Boulder en Monterrey,13
-box-monterrey,27679,Box en Monterrey,222
+box-monterrey,27679,Box en Monterrey,223
 calistenia-monterrey,27681,Calistenia en Monterrey,10
 combate-monterrey,27682,Combate en Monterrey,139
-crossfit-monterrey,27684,CrossFit en Monterrey,68
-funcional-monterrey,27686,Funcional en Monterrey,154
+crossfit-monterrey,27684,CrossFit en Monterrey,69
+funcional-monterrey,27686,Funcional en Monterrey,158
 hiit-monterrey,27687,HIIT en Monterrey,15
 hyrox-monterrey,27689,HYROX en Monterrey,32
-indoor-cycling-monterrey,27690,Indoor cycling en Monterrey,145
+indoor-cycling-monterrey,27690,Indoor cycling en Monterrey,142
 jiu-jitsu-brasileno-monterrey,35749,Jiu-jitsu brasileño en Monterrey,15
 jumping-monterrey,27691,Jumping en Monterrey,20
 karate-monterrey,35750,Karate en Monterrey,15
@@ -339,30 +374,30 @@ kickboxing-monterrey,35751,Kickboxing en Monterrey,10
 krav-maga-monterrey,35752,Krav maga en Monterrey,7
 mma-monterrey,27692,MMA en Monterrey,29
 muay-thai-monterrey,27693,Muay thai en Monterrey,22
-natacion-monterrey,27694,Natación en Monterrey,85
-pilates-mat-monterrey,27695,Pilates mat en Monterrey,277
-pilates-reformer-monterrey,27696,Pilates reformer en Monterrey,52
+natacion-monterrey,27694,Natación en Monterrey,84
+pilates-mat-monterrey,27695,Pilates mat en Monterrey,278
+pilates-reformer-monterrey,27696,Pilates reformer en Monterrey,53
 pole-fitness-monterrey,27697,Pole fitness en Monterrey,16
-rehabilitacion-monterrey,31357,Rehabilitación en Monterrey,48
+rehabilitacion-monterrey,31357,Rehabilitación en Monterrey,49
 ropa-deportiva-monterrey,35753,Ropa deportiva en Monterrey,62
 suplementos-monterrey,27698,Suplementos en Monterrey,89
 taekwondo-monterrey,35754,Taekwondo en Monterrey,77
 tenis-monterrey,35755,Tenis en Monterrey,7
-yoga-monterrey,27699,Yoga en Monterrey,149
+yoga-monterrey,27699,Yoga en Monterrey,150
 zumba-monterrey,27700,Zumba en Monterrey,28
-gimnasios-con-alberca-monterrey,40098,Gimnasios con alberca en Monterrey,12
+gimnasios-con-alberca-monterrey,40098,Gimnasios con alberca en Monterrey,11
 reserva-en-linea-monterrey,42781,Clases con reserva en línea en Monterrey,7
-totalpass-monterrey,40099,Dónde usar TotalPass en Monterrey,854
-wellhub-monterrey,40100,Dónde usar Wellhub en Monterrey,181
-fitpass-monterrey,40101,Dónde usar Fitpass en Monterrey,174
-gimnasios-morelia,27701,Gimnasios en Morelia,301
-baile-fitness-morelia,27702,Baile fitness en Morelia,62
+totalpass-monterrey,40099,Dónde usar TotalPass en Monterrey,857
+wellhub-monterrey,40100,Dónde usar Wellhub en Monterrey,179
+fitpass-monterrey,40101,Dónde usar Fitpass en Monterrey,173
+gimnasios-morelia,27701,Gimnasios en Morelia,304
+baile-fitness-morelia,27702,Baile fitness en Morelia,63
 ballet-morelia,46984,Ballet en Morelia,9
 barre-morelia,27703,Barre en Morelia,24
-box-morelia,27704,Box en Morelia,27
+box-morelia,27704,Box en Morelia,28
 combate-morelia,46985,Combate en Morelia,36
 crossfit-morelia,27705,CrossFit en Morelia,19
-funcional-morelia,27706,Funcional en Morelia,30
+funcional-morelia,27706,Funcional en Morelia,33
 indoor-cycling-morelia,27708,Indoor cycling en Morelia,22
 mma-morelia,46986,MMA en Morelia,8
 natacion-morelia,46987,Natación en Morelia,29
@@ -376,7 +411,7 @@ taekwondo-morelia,46992,Taekwondo en Morelia,8
 tenis-morelia,46993,Tenis en Morelia,9
 yoga-morelia,27710,Yoga en Morelia,43
 zumba-morelia,27711,Zumba en Morelia,6
-totalpass-morelia,40102,Dónde usar TotalPass en Morelia,169
+totalpass-morelia,40102,Dónde usar TotalPass en Morelia,177
 gimnasios-merida,27712,Gimnasios en Mérida,522
 baile-fitness-merida,27713,Baile fitness en Mérida,148
 ballet-merida,42782,Ballet en Mérida,7
@@ -384,8 +419,8 @@ barre-merida,27714,Barre en Mérida,16
 boulder-merida,40214,Boulder en Mérida,9
 box-merida,27716,Box en Mérida,66
 combate-merida,40215,Combate en Mérida,45
-crossfit-merida,27717,CrossFit en Mérida,10
-funcional-merida,27718,Funcional en Mérida,49
+crossfit-merida,27717,CrossFit en Mérida,11
+funcional-merida,27718,Funcional en Mérida,52
 hyrox-merida,27720,HYROX en Mérida,12
 indoor-cycling-merida,27721,Indoor cycling en Mérida,23
 jiu-jitsu-brasileno-merida,40216,Jiu-jitsu brasileño en Mérida,10
@@ -393,7 +428,7 @@ jumping-merida,27722,Jumping en Mérida,14
 karate-merida,40217,Karate en Mérida,9
 kickboxing-merida,42783,Kickboxing en Mérida,6
 mma-merida,40218,MMA en Mérida,8
-natacion-merida,27723,Natación en Mérida,57
+natacion-merida,27723,Natación en Mérida,58
 pilates-mat-merida,27724,Pilates mat en Mérida,56
 pilates-reformer-merida,27725,Pilates reformer en Mérida,15
 pole-fitness-merida,27726,Pole fitness en Mérida,7
@@ -401,84 +436,86 @@ ropa-deportiva-merida,40219,Ropa deportiva en Mérida,13
 suplementos-merida,40220,Suplementos en Mérida,35
 taekwondo-merida,42784,Taekwondo en Mérida,14
 tenis-merida,27729,Tenis en Mérida,10
-yoga-merida,27730,Yoga en Mérida,73
+yoga-merida,27730,Yoga en Mérida,74
 zumba-merida,27731,Zumba en Mérida,16
-totalpass-merida,40103,Dónde usar TotalPass en Mérida,110
-fitpass-merida,40104,Dónde usar Fitpass en Mérida,72
+totalpass-merida,40103,Dónde usar TotalPass en Mérida,114
+fitpass-merida,40104,Dónde usar Fitpass en Mérida,73
 totalpass-nuevo-laredo,40105,Dónde usar TotalPass en Nuevo Laredo,9
-gimnasios-oaxaca,38710,Gimnasios en Oaxaca,6
+gimnasios-oaxaca,38710,Gimnasios en Oaxaca,8
 funcional-oaxaca,46994,Funcional en Oaxaca,6
-totalpass-oaxaca,40106,Dónde usar TotalPass en Oaxaca,17
-gimnasios-pachuca,27733,Gimnasios en Pachuca,20
+totalpass-oaxaca,40106,Dónde usar TotalPass en Oaxaca,19
+gimnasios-pachuca,27733,Gimnasios en Pachuca,22
 barre-pachuca,27734,Barre en Pachuca,9
 box-pachuca,27735,Box en Pachuca,6
-funcional-pachuca,27739,Funcional en Pachuca,12
+crossfit-pachuca,27737,CrossFit en Pachuca,7
+funcional-pachuca,27739,Funcional en Pachuca,13
 pilates-mat-pachuca,27740,Pilates mat en Pachuca,12
 yoga-pachuca,27741,Yoga en Pachuca,9
-totalpass-pachuca,40107,Dónde usar TotalPass en Pachuca,43
+totalpass-pachuca,40107,Dónde usar TotalPass en Pachuca,47
 gimnasios-piedras-negras,27742,Gimnasios en Piedras Negras,7
-totalpass-piedras-negras,40108,Dónde usar TotalPass en Piedras Negras,11
+totalpass-piedras-negras,40108,Dónde usar TotalPass en Piedras Negras,12
 gimnasios-playa-del-carmen,27743,Gimnasios en Playa del Carmen,20
 funcional-playa-del-carmen,27745,Funcional en Playa del Carmen,13
 pilates-mat-playa-del-carmen,27746,Pilates mat en Playa del Carmen,6
 totalpass-playa-del-carmen,40109,Dónde usar TotalPass en Playa del Carmen,32
 fitpass-playa-del-carmen,40110,Dónde usar Fitpass en Playa del Carmen,12
-gimnasios-puebla,27747,Gimnasios en Puebla,1120
-baile-fitness-puebla,27748,Baile fitness en Puebla,212
+gimnasios-puebla,27747,Gimnasios en Puebla,1123
+baile-fitness-puebla,27748,Baile fitness en Puebla,215
 ballet-puebla,27749,Ballet en Puebla,29
-barre-puebla,27750,Barre en Puebla,69
+barre-puebla,27750,Barre en Puebla,66
 boulder-puebla,27751,Boulder en Puebla,22
-box-puebla,27752,Box en Puebla,148
+box-puebla,27752,Box en Puebla,149
 calistenia-puebla,27753,Calistenia en Puebla,8
-combate-puebla,27754,Combate en Puebla,105
-crossfit-puebla,27755,CrossFit en Puebla,47
+combate-puebla,27754,Combate en Puebla,106
+crossfit-puebla,27755,CrossFit en Puebla,50
 ems-puebla,31359,EMS en Puebla,7
-funcional-puebla,27756,Funcional en Puebla,99
-hiit-puebla,27757,HIIT en Puebla,14
+funcional-puebla,27756,Funcional en Puebla,103
+hiit-puebla,27757,HIIT en Puebla,16
 hyrox-puebla,27758,HYROX en Puebla,11
-indoor-cycling-puebla,27759,Indoor cycling en Puebla,60
+indoor-cycling-puebla,27759,Indoor cycling en Puebla,61
 jiu-jitsu-brasileno-puebla,38712,Jiu-jitsu brasileño en Puebla,12
 karate-puebla,38713,Karate en Puebla,20
 kickboxing-puebla,38714,Kickboxing en Puebla,10
-mma-puebla,27760,MMA en Puebla,28
+mma-puebla,27760,MMA en Puebla,29
 natacion-puebla,27761,Natación en Puebla,75
 pilates-mat-puebla,27763,Pilates mat en Puebla,152
-pilates-reformer-puebla,27764,Pilates reformer en Puebla,38
+pilates-reformer-puebla,27764,Pilates reformer en Puebla,37
 pole-fitness-puebla,27765,Pole fitness en Puebla,12
-rehabilitacion-puebla,31360,Rehabilitación en Puebla,16
+rehabilitacion-puebla,31360,Rehabilitación en Puebla,17
 ropa-deportiva-puebla,38715,Ropa deportiva en Puebla,64
 suplementos-puebla,27767,Suplementos en Puebla,73
 taekwondo-puebla,38716,Taekwondo en Puebla,57
 tenis-puebla,38717,Tenis en Puebla,11
-yoga-puebla,27768,Yoga en Puebla,140
+yoga-puebla,27768,Yoga en Puebla,137
 zumba-puebla,27770,Zumba en Puebla,55
 gimnasios-con-alberca-puebla,46995,Gimnasios con alberca en Puebla,6
-totalpass-puebla,40111,Dónde usar TotalPass en Puebla,370
+totalpass-puebla,40111,Dónde usar TotalPass en Puebla,374
 wellhub-puebla,40112,Dónde usar Wellhub en Puebla,51
-fitpass-puebla,40113,Dónde usar Fitpass en Puebla,318
-gimnasios-puerto-vallarta,27771,Gimnasios en Puerto Vallarta,7
-totalpass-puerto-vallarta,40114,Dónde usar TotalPass en Puerto Vallarta,9
-gimnasios-queretaro,27772,Gimnasios en Querétaro,596
+fitpass-puebla,40113,Dónde usar Fitpass en Puebla,319
+gimnasios-puerto-vallarta,27771,Gimnasios en Puerto Vallarta,8
+totalpass-puerto-vallarta,40114,Dónde usar TotalPass en Puerto Vallarta,10
+gimnasios-queretaro,27772,Gimnasios en Querétaro,603
 baile-fitness-queretaro,27773,Baile fitness en Querétaro,163
 ballet-queretaro,40115,Ballet en Querétaro,6
 barre-queretaro,27775,Barre en Querétaro,61
 boulder-queretaro,38718,Boulder en Querétaro,11
-box-queretaro,27777,Box en Querétaro,90
+box-queretaro,27777,Box en Querétaro,92
 calistenia-queretaro,27778,Calistenia en Querétaro,8
-combate-queretaro,27780,Combate en Querétaro,63
-crossfit-queretaro,27781,CrossFit en Querétaro,39
+combate-queretaro,27780,Combate en Querétaro,62
+crossfit-queretaro,27781,CrossFit en Querétaro,40
 ems-queretaro,31361,EMS en Querétaro,6
-funcional-queretaro,27782,Funcional en Querétaro,129
-hiit-queretaro,27783,HIIT en Querétaro,16
+funcional-queretaro,27782,Funcional en Querétaro,133
+hiit-queretaro,27783,HIIT en Querétaro,15
 hyrox-queretaro,27784,HYROX en Querétaro,15
 indoor-cycling-queretaro,27785,Indoor cycling en Querétaro,69
 jiu-jitsu-brasileno-queretaro,40116,Jiu-jitsu brasileño en Querétaro,7
 karate-queretaro,40117,Karate en Querétaro,6
+kickboxing-queretaro,38719,Kickboxing en Querétaro,6
 krav-maga-queretaro,40118,Krav maga en Querétaro,6
 mma-queretaro,27787,MMA en Querétaro,13
-natacion-queretaro,27788,Natación en Querétaro,65
+natacion-queretaro,27788,Natación en Querétaro,66
 pilates-mat-queretaro,27790,Pilates mat en Querétaro,193
-pilates-reformer-queretaro,27791,Pilates reformer en Querétaro,66
+pilates-reformer-queretaro,27791,Pilates reformer en Querétaro,62
 pole-fitness-queretaro,27792,Pole fitness en Querétaro,9
 rehabilitacion-queretaro,31362,Rehabilitación en Querétaro,39
 ropa-deportiva-queretaro,38720,Ropa deportiva en Querétaro,24
@@ -486,10 +523,10 @@ salsa-y-bachata-queretaro,27793,Salsa y bachata en Querétaro,10
 suplementos-queretaro,38721,Suplementos en Querétaro,58
 taekwondo-queretaro,38722,Taekwondo en Querétaro,14
 tenis-queretaro,27794,Tenis en Querétaro,9
-yoga-queretaro,27795,Yoga en Querétaro,134
+yoga-queretaro,27795,Yoga en Querétaro,135
 zumba-queretaro,27796,Zumba en Querétaro,10
 gimnasios-con-alberca-queretaro,40119,Gimnasios con alberca en Querétaro,8
-totalpass-queretaro,40120,Dónde usar TotalPass en Querétaro,572
+totalpass-queretaro,40120,Dónde usar TotalPass en Querétaro,584
 wellhub-queretaro,40121,Dónde usar Wellhub en Querétaro,66
 fitpass-queretaro,40122,Dónde usar Fitpass en Querétaro,324
 gimnasios-reynosa,27797,Gimnasios en Reynosa,204
@@ -510,7 +547,7 @@ barre-saltillo,27802,Barre en Saltillo,9
 box-saltillo,27803,Box en Saltillo,42
 combate-saltillo,47005,Combate en Saltillo,26
 crossfit-saltillo,27804,CrossFit en Saltillo,8
-funcional-saltillo,27805,Funcional en Saltillo,36
+funcional-saltillo,27805,Funcional en Saltillo,37
 hyrox-saltillo,27806,HYROX en Saltillo,10
 indoor-cycling-saltillo,27807,Indoor cycling en Saltillo,14
 natacion-saltillo,47006,Natación en Saltillo,10
@@ -522,25 +559,25 @@ suplementos-saltillo,47009,Suplementos en Saltillo,12
 taekwondo-saltillo,47010,Taekwondo en Saltillo,27
 yoga-saltillo,27809,Yoga en Saltillo,27
 zumba-saltillo,27810,Zumba en Saltillo,8
-totalpass-saltillo,40124,Dónde usar TotalPass en Saltillo,112
-gimnasios-san-juan-del-rio,27811,Gimnasios en San Juan del Río,8
+totalpass-saltillo,40124,Dónde usar TotalPass en Saltillo,117
+gimnasios-san-juan-del-rio,27811,Gimnasios en San Juan del Río,9
 indoor-cycling-san-juan-del-rio,27813,Indoor cycling en San Juan del Río,8
 pilates-mat-san-juan-del-rio,27814,Pilates mat en San Juan del Río,6
-totalpass-san-juan-del-rio,40125,Dónde usar TotalPass en San Juan del Río,24
+totalpass-san-juan-del-rio,40125,Dónde usar TotalPass en San Juan del Río,26
 fitpass-san-juan-del-rio,40126,Dónde usar Fitpass en San Juan del Río,8
-gimnasios-san-luis-potosi,27815,Gimnasios en San Luis Potosí,359
-baile-fitness-san-luis-potosi,27816,Baile fitness en San Luis Potosí,72
+gimnasios-san-luis-potosi,27815,Gimnasios en San Luis Potosí,357
+baile-fitness-san-luis-potosi,27816,Baile fitness en San Luis Potosí,73
 barre-san-luis-potosi,27817,Barre en San Luis Potosí,11
-box-san-luis-potosi,27818,Box en San Luis Potosí,52
+box-san-luis-potosi,27818,Box en San Luis Potosí,55
 combate-san-luis-potosi,42785,Combate en San Luis Potosí,49
-crossfit-san-luis-potosi,27820,CrossFit en San Luis Potosí,21
-funcional-san-luis-potosi,27821,Funcional en San Luis Potosí,29
+crossfit-san-luis-potosi,27820,CrossFit en San Luis Potosí,23
+funcional-san-luis-potosi,27821,Funcional en San Luis Potosí,35
 hyrox-san-luis-potosi,27823,HYROX en San Luis Potosí,6
-indoor-cycling-san-luis-potosi,27824,Indoor cycling en San Luis Potosí,9
+indoor-cycling-san-luis-potosi,27824,Indoor cycling en San Luis Potosí,11
 karate-san-luis-potosi,42786,Karate en San Luis Potosí,11
-mma-san-luis-potosi,42787,MMA en San Luis Potosí,7
+mma-san-luis-potosi,42787,MMA en San Luis Potosí,8
 natacion-san-luis-potosi,42788,Natación en San Luis Potosí,37
-pilates-mat-san-luis-potosi,27825,Pilates mat en San Luis Potosí,42
+pilates-mat-san-luis-potosi,27825,Pilates mat en San Luis Potosí,41
 pilates-reformer-san-luis-potosi,27826,Pilates reformer en San Luis Potosí,7
 pole-fitness-san-luis-potosi,27828,Pole fitness en San Luis Potosí,13
 ropa-deportiva-san-luis-potosi,42789,Ropa deportiva en San Luis Potosí,16
@@ -548,14 +585,14 @@ suplementos-san-luis-potosi,42790,Suplementos en San Luis Potosí,24
 taekwondo-san-luis-potosi,42791,Taekwondo en San Luis Potosí,14
 yoga-san-luis-potosi,27829,Yoga en San Luis Potosí,65
 zumba-san-luis-potosi,27830,Zumba en San Luis Potosí,14
-totalpass-san-luis-potosi,40127,Dónde usar TotalPass en San Luis Potosí,89
+totalpass-san-luis-potosi,40127,Dónde usar TotalPass en San Luis Potosí,91
 wellhub-san-luis-potosi,40128,Dónde usar Wellhub en San Luis Potosí,10
 fitpass-san-luis-potosi,40129,Dónde usar Fitpass en San Luis Potosí,20
 totalpass-san-martin-texmelucan-de-labastida,40130,Dónde usar TotalPass en San Martin Texmelucan de Labastida,7
 totalpass-san-miguel-de-allende,40131,Dónde usar TotalPass en San Miguel de Allende,7
-gimnasios-silao-de-la-victoria,27831,Gimnasios en Silao de la Victoria,9
+gimnasios-silao-de-la-victoria,27831,Gimnasios en Silao de la Victoria,10
 totalpass-silao-de-la-victoria,40132,Dónde usar TotalPass en Silao de la Victoria,13
-gimnasios-tampico,27832,Gimnasios en Tampico,271
+gimnasios-tampico,27832,Gimnasios en Tampico,272
 baile-fitness-tampico,27833,Baile fitness en Tampico,53
 ballet-tampico,47011,Ballet en Tampico,9
 barre-tampico,27834,Barre en Tampico,7
@@ -572,18 +609,18 @@ suplementos-tampico,47018,Suplementos en Tampico,24
 taekwondo-tampico,47019,Taekwondo en Tampico,19
 yoga-tampico,38724,Yoga en Tampico,28
 zumba-tampico,27840,Zumba en Tampico,18
-totalpass-tampico,40133,Dónde usar TotalPass en Tampico,48
-totalpass-tapachula,40134,Dónde usar TotalPass en Tapachula,6
+totalpass-tampico,40133,Dónde usar TotalPass en Tampico,53
+totalpass-tapachula,40134,Dónde usar TotalPass en Tapachula,7
 gimnasios-tepic,27841,Gimnasios en Tepic,10
 funcional-tepic,27842,Funcional en Tepic,8
 totalpass-tepic,40135,Dónde usar TotalPass en Tepic,19
-gimnasios-tijuana,27844,Gimnasios en Tijuana,354
+gimnasios-tijuana,27844,Gimnasios en Tijuana,358
 baile-fitness-tijuana,27845,Baile fitness en Tijuana,72
 barre-tijuana,27846,Barre en Tijuana,14
 box-tijuana,27847,Box en Tijuana,69
 combate-tijuana,38725,Combate en Tijuana,40
-crossfit-tijuana,38726,CrossFit en Tijuana,12
-funcional-tijuana,27849,Funcional en Tijuana,6
+crossfit-tijuana,38726,CrossFit en Tijuana,13
+funcional-tijuana,27849,Funcional en Tijuana,8
 indoor-cycling-tijuana,27850,Indoor cycling en Tijuana,23
 karate-tijuana,38727,Karate en Tijuana,17
 mma-tijuana,38728,MMA en Tijuana,11
@@ -594,27 +631,28 @@ suplementos-tijuana,38731,Suplementos en Tijuana,30
 taekwondo-tijuana,38732,Taekwondo en Tijuana,15
 yoga-tijuana,27852,Yoga en Tijuana,41
 zumba-tijuana,27853,Zumba en Tijuana,12
-totalpass-tijuana,40136,Dónde usar TotalPass en Tijuana,46
+totalpass-tijuana,40136,Dónde usar TotalPass en Tijuana,51
 wellhub-tijuana,40137,Dónde usar Wellhub en Tijuana,12
-gimnasios-toluca,27855,Gimnasios en Toluca,1111
-baile-fitness-toluca,27856,Baile fitness en Toluca,197
+fitpass-tijuana,48162,Dónde usar Fitpass en Tijuana,6
+gimnasios-toluca,27855,Gimnasios en Toluca,1109
+baile-fitness-toluca,27856,Baile fitness en Toluca,198
 ballet-toluca,42792,Ballet en Toluca,13
 barre-toluca,27857,Barre en Toluca,25
-box-toluca,27859,Box en Toluca,90
-calistenia-toluca,27860,Calistenia en Toluca,8
-combate-toluca,27862,Combate en Toluca,94
+box-toluca,27859,Box en Toluca,88
+calistenia-toluca,27860,Calistenia en Toluca,7
+combate-toluca,27862,Combate en Toluca,93
 crossfit-toluca,27863,CrossFit en Toluca,37
-funcional-toluca,27864,Funcional en Toluca,40
+funcional-toluca,27864,Funcional en Toluca,41
 hyrox-toluca,27867,HYROX en Toluca,11
-indoor-cycling-toluca,27869,Indoor cycling en Toluca,24
-karate-toluca,27871,Karate en Toluca,27
+indoor-cycling-toluca,27869,Indoor cycling en Toluca,26
+karate-toluca,27871,Karate en Toluca,26
 kickboxing-toluca,27872,Kickboxing en Toluca,12
 mma-toluca,27874,MMA en Toluca,9
 muay-thai-toluca,42793,Muay thai en Toluca,7
-natacion-toluca,27875,Natación en Toluca,49
+natacion-toluca,27875,Natación en Toluca,50
 pilates-mat-toluca,27877,Pilates mat en Toluca,77
 pilates-reformer-toluca,27879,Pilates reformer en Toluca,18
-pole-fitness-toluca,27880,Pole fitness en Toluca,12
+pole-fitness-toluca,27880,Pole fitness en Toluca,13
 rehabilitacion-toluca,31364,Rehabilitación en Toluca,16
 ropa-deportiva-toluca,42794,Ropa deportiva en Toluca,35
 salsa-y-bachata-toluca,42795,Salsa y bachata en Toluca,7
@@ -625,15 +663,16 @@ telas-y-danza-aerea-toluca,31365,Telas y danza aérea en Toluca,8
 tenis-toluca,27886,Tenis en Toluca,9
 yoga-toluca,27887,Yoga en Toluca,81
 zumba-toluca,27888,Zumba en Toluca,82
-totalpass-toluca,40139,Dónde usar TotalPass en Toluca,330
+gimnasios-con-alberca-toluca,40138,Gimnasios con alberca en Toluca,6
+totalpass-toluca,40139,Dónde usar TotalPass en Toluca,334
 wellhub-toluca,40140,Dónde usar Wellhub en Toluca,50
 fitpass-toluca,40141,Dónde usar Fitpass en Toluca,100
 gimnasios-torreon,27890,Gimnasios en Torreón,377
 baile-fitness-torreon,27891,Baile fitness en Torreón,74
-box-torreon,27892,Box en Torreón,48
+box-torreon,27892,Box en Torreón,49
 combate-torreon,42796,Combate en Torreón,26
 crossfit-torreon,27894,CrossFit en Torreón,9
-funcional-torreon,27895,Funcional en Torreón,11
+funcional-torreon,27895,Funcional en Torreón,12
 hyrox-torreon,27896,HYROX en Torreón,8
 indoor-cycling-torreon,42797,Indoor cycling en Torreón,21
 natacion-torreon,27897,Natación en Torreón,24
@@ -643,14 +682,14 @@ suplementos-torreon,42799,Suplementos en Torreón,23
 taekwondo-torreon,42800,Taekwondo en Torreón,35
 yoga-torreon,27900,Yoga en Torreón,45
 zumba-torreon,27902,Zumba en Torreón,8
-totalpass-torreon,40142,Dónde usar TotalPass en Torreón,54
+totalpass-torreon,40142,Dónde usar TotalPass en Torreón,55
 wellhub-torreon,42801,Dónde usar Wellhub en Torreón,8
 gimnasios-tuxtla-gutierrez,27903,Gimnasios en Tuxtla Gutiérrez,261
 baile-fitness-tuxtla-gutierrez,27905,Baile fitness en Tuxtla Gutiérrez,45
 box-tuxtla-gutierrez,27907,Box en Tuxtla Gutiérrez,29
 combate-tuxtla-gutierrez,47020,Combate en Tuxtla Gutiérrez,36
-crossfit-tuxtla-gutierrez,27908,CrossFit en Tuxtla Gutiérrez,15
-funcional-tuxtla-gutierrez,27910,Funcional en Tuxtla Gutiérrez,12
+crossfit-tuxtla-gutierrez,27908,CrossFit en Tuxtla Gutiérrez,16
+funcional-tuxtla-gutierrez,27910,Funcional en Tuxtla Gutiérrez,13
 indoor-cycling-tuxtla-gutierrez,47021,Indoor cycling en Tuxtla Gutiérrez,8
 natacion-tuxtla-gutierrez,47022,Natación en Tuxtla Gutiérrez,39
 pilates-mat-tuxtla-gutierrez,47023,Pilates mat en Tuxtla Gutiérrez,17
@@ -659,29 +698,30 @@ suplementos-tuxtla-gutierrez,47025,Suplementos en Tuxtla Gutiérrez,23
 taekwondo-tuxtla-gutierrez,47026,Taekwondo en Tuxtla Gutiérrez,11
 yoga-tuxtla-gutierrez,47027,Yoga en Tuxtla Gutiérrez,24
 zumba-tuxtla-gutierrez,27912,Zumba en Tuxtla Gutiérrez,9
-totalpass-tuxtla-gutierrez,40143,Dónde usar TotalPass en Tuxtla Gutiérrez,21
-gimnasios-uruapan,27913,Gimnasios en Uruapan,19
-funcional-uruapan,27915,Funcional en Uruapan,7
+totalpass-tuxtla-gutierrez,40143,Dónde usar TotalPass en Tuxtla Gutiérrez,22
+gimnasios-uruapan,27913,Gimnasios en Uruapan,18
+funcional-uruapan,27915,Funcional en Uruapan,8
 totalpass-uruapan,40144,Dónde usar TotalPass en Uruapan,30
-gimnasios-ciudad-de-mexico,27916,Gimnasios en Ciudad de México,2880
-baile-fitness-ciudad-de-mexico,27918,Baile fitness en Ciudad de México,776
-ballet-ciudad-de-mexico,27920,Ballet en Ciudad de México,78
-barre-ciudad-de-mexico,27921,Barre en Ciudad de México,181
+gimnasios-ciudad-de-mexico,27916,Gimnasios en Ciudad de México,2895
+baile-fitness-ciudad-de-mexico,27918,Baile fitness en Ciudad de México,781
+ballet-ciudad-de-mexico,27920,Ballet en Ciudad de México,81
+barre-ciudad-de-mexico,27921,Barre en Ciudad de México,183
 bootcamp-ciudad-de-mexico,31366,Bootcamp en Ciudad de México,9
 boulder-ciudad-de-mexico,27923,Boulder en Ciudad de México,44
-box-ciudad-de-mexico,27925,Box en Ciudad de México,480
-calistenia-ciudad-de-mexico,27926,Calistenia en Ciudad de México,17
-combate-ciudad-de-mexico,27927,Combate en Ciudad de México,372
-crossfit-ciudad-de-mexico,27929,CrossFit en Ciudad de México,158
+box-ciudad-de-mexico,27925,Box en Ciudad de México,484
+calistenia-ciudad-de-mexico,27926,Calistenia en Ciudad de México,18
+combate-ciudad-de-mexico,27927,Combate en Ciudad de México,371
+crossfit-ciudad-de-mexico,27929,CrossFit en Ciudad de México,159
 ems-ciudad-de-mexico,31367,EMS en Ciudad de México,17
-funcional-ciudad-de-mexico,27930,Funcional en Ciudad de México,326
-hiit-ciudad-de-mexico,27931,HIIT en Ciudad de México,36
+funcional-ciudad-de-mexico,27930,Funcional en Ciudad de México,335
+hiit-ciudad-de-mexico,27931,HIIT en Ciudad de México,31
 hyrox-ciudad-de-mexico,27933,HYROX en Ciudad de México,94
 hot-yoga-ciudad-de-mexico,27934,Hot yoga en Ciudad de México,6
-indoor-cycling-ciudad-de-mexico,27936,Indoor cycling en Ciudad de México,133
+indoor-cycling-ciudad-de-mexico,27936,Indoor cycling en Ciudad de México,134
 infantil-ciudad-de-mexico,31368,Infantil en Ciudad de México,11
 jazz-ciudad-de-mexico,31369,Jazz en Ciudad de México,9
 jiu-jitsu-brasileno-ciudad-de-mexico,27937,Jiu-jitsu brasileño en Ciudad de México,21
+judo-ciudad-de-mexico,38733,Judo en Ciudad de México,6
 karate-ciudad-de-mexico,27938,Karate en Ciudad de México,95
 kickboxing-ciudad-de-mexico,27939,Kickboxing en Ciudad de México,43
 krav-maga-ciudad-de-mexico,27940,Krav maga en Ciudad de México,12
@@ -691,8 +731,8 @@ muay-thai-ciudad-de-mexico,27942,Muay thai en Ciudad de México,24
 natacion-ciudad-de-mexico,27943,Natación en Ciudad de México,318
 parkour-ciudad-de-mexico,27944,Parkour en Ciudad de México,9
 pilates-mat-ciudad-de-mexico,27946,Pilates mat en Ciudad de México,534
-pilates-reformer-ciudad-de-mexico,27948,Pilates reformer en Ciudad de México,127
-pole-fitness-ciudad-de-mexico,27950,Pole fitness en Ciudad de México,53
+pilates-reformer-ciudad-de-mexico,27948,Pilates reformer en Ciudad de México,122
+pole-fitness-ciudad-de-mexico,27950,Pole fitness en Ciudad de México,54
 padel-ciudad-de-mexico,27952,Pádel en Ciudad de México,12
 rehabilitacion-ciudad-de-mexico,31371,Rehabilitación en Ciudad de México,86
 ropa-deportiva-ciudad-de-mexico,27954,Ropa deportiva en Ciudad de México,97
@@ -701,51 +741,52 @@ squash-ciudad-de-mexico,27957,Squash en Ciudad de México,30
 suplementos-ciudad-de-mexico,27960,Suplementos en Ciudad de México,168
 taekwondo-ciudad-de-mexico,27962,Taekwondo en Ciudad de México,108
 tai-chi-ciudad-de-mexico,31372,Tai chi en Ciudad de México,8
-telas-y-danza-aerea-ciudad-de-mexico,31373,Telas y danza aérea en Ciudad de México,19
-tenis-ciudad-de-mexico,27964,Tenis en Ciudad de México,37
-yoga-ciudad-de-mexico,27966,Yoga en Ciudad de México,478
-zumba-ciudad-de-mexico,27967,Zumba en Ciudad de México,87
+telas-y-danza-aerea-ciudad-de-mexico,31373,Telas y danza aérea en Ciudad de México,22
+tenis-ciudad-de-mexico,27964,Tenis en Ciudad de México,38
+yoga-ciudad-de-mexico,27966,Yoga en Ciudad de México,484
+zumba-ciudad-de-mexico,27967,Zumba en Ciudad de México,86
 gimnasios-24-horas-ciudad-de-mexico,40160,Gimnasios abiertos 24 horas en Ciudad de México,8
-gimnasios-con-alberca-ciudad-de-mexico,40161,Gimnasios con alberca en Ciudad de México,64
-reserva-en-linea-ciudad-de-mexico,42802,Clases con reserva en línea en Ciudad de México,45
-totalpass-ciudad-de-mexico,40162,Dónde usar TotalPass en Ciudad de México,2079
-wellhub-ciudad-de-mexico,40163,Dónde usar Wellhub en Ciudad de México,638
-fitpass-ciudad-de-mexico,40164,Dónde usar Fitpass en Ciudad de México,1015
-gimnasios-veracruz,27968,Gimnasios en Veracruz,18
+gimnasios-con-alberca-ciudad-de-mexico,40161,Gimnasios con alberca en Ciudad de México,65
+reserva-en-linea-ciudad-de-mexico,42802,Clases con reserva en línea en Ciudad de México,50
+totalpass-ciudad-de-mexico,40162,Dónde usar TotalPass en Ciudad de México,2112
+wellhub-ciudad-de-mexico,40163,Dónde usar Wellhub en Ciudad de México,637
+fitpass-ciudad-de-mexico,40164,Dónde usar Fitpass en Ciudad de México,1021
+gimnasios-veracruz,27968,Gimnasios en Veracruz,17
 pilates-mat-veracruz,27971,Pilates mat en Veracruz,6
 yoga-veracruz,27972,Yoga en Veracruz,7
-totalpass-veracruz,40165,Dónde usar TotalPass en Veracruz,29
-gimnasios-villahermosa,27973,Gimnasios en Villahermosa,24
+totalpass-veracruz,40165,Dónde usar TotalPass en Veracruz,28
+gimnasios-villahermosa,27973,Gimnasios en Villahermosa,25
 box-villahermosa,27974,Box en Villahermosa,6
-funcional-villahermosa,27976,Funcional en Villahermosa,19
+funcional-villahermosa,27976,Funcional en Villahermosa,20
 pilates-mat-villahermosa,27977,Pilates mat en Villahermosa,9
-totalpass-villahermosa,40166,Dónde usar TotalPass en Villahermosa,49
-gimnasios-xalapa,27979,Gimnasios en Xalapa,25
-totalpass-xalapa,40167,Dónde usar TotalPass en Xalapa,27
+totalpass-villahermosa,40166,Dónde usar TotalPass en Villahermosa,50
+gimnasios-xalapa,27979,Gimnasios en Xalapa,30
+funcional-xalapa,27981,Funcional en Xalapa,9
+totalpass-xalapa,40167,Dónde usar TotalPass en Xalapa,31
 totalpass-zamora,40168,Dónde usar TotalPass en Zamora,7
-gimnasios-guadalajara,27982,Gimnasios en Guadalajara,1231
-baile-fitness-guadalajara,27983,Baile fitness en Guadalajara,258
-ballet-guadalajara,35756,Ballet en Guadalajara,24
-barre-guadalajara,27985,Barre en Guadalajara,79
+gimnasios-guadalajara,27982,Gimnasios en Guadalajara,1230
+baile-fitness-guadalajara,27983,Baile fitness en Guadalajara,260
+ballet-guadalajara,35756,Ballet en Guadalajara,25
+barre-guadalajara,27985,Barre en Guadalajara,82
 boulder-guadalajara,27986,Boulder en Guadalajara,15
-box-guadalajara,27988,Box en Guadalajara,221
+box-guadalajara,27988,Box en Guadalajara,223
 calistenia-guadalajara,27989,Calistenia en Guadalajara,14
 combate-guadalajara,27991,Combate en Guadalajara,114
 crossfit-guadalajara,27992,CrossFit en Guadalajara,65
-funcional-guadalajara,27994,Funcional en Guadalajara,154
+funcional-guadalajara,27994,Funcional en Guadalajara,159
 hiit-guadalajara,27996,HIIT en Guadalajara,31
 hyrox-guadalajara,27997,HYROX en Guadalajara,23
-indoor-cycling-guadalajara,27999,Indoor cycling en Guadalajara,95
+indoor-cycling-guadalajara,27999,Indoor cycling en Guadalajara,96
 infantil-guadalajara,35757,Infantil en Guadalajara,12
 jiu-jitsu-brasileno-guadalajara,35758,Jiu-jitsu brasileño en Guadalajara,13
 jumping-guadalajara,28001,Jumping en Guadalajara,7
 karate-guadalajara,35759,Karate en Guadalajara,26
 mma-guadalajara,28002,MMA en Guadalajara,46
-natacion-guadalajara,28004,Natación en Guadalajara,124
-pilates-mat-guadalajara,28005,Pilates mat en Guadalajara,189
+natacion-guadalajara,28004,Natación en Guadalajara,123
+pilates-mat-guadalajara,28005,Pilates mat en Guadalajara,190
 pilates-reformer-guadalajara,28007,Pilates reformer en Guadalajara,64
 pole-fitness-guadalajara,28009,Pole fitness en Guadalajara,21
-rehabilitacion-guadalajara,31374,Rehabilitación en Guadalajara,24
+rehabilitacion-guadalajara,31374,Rehabilitación en Guadalajara,26
 ropa-deportiva-guadalajara,35760,Ropa deportiva en Guadalajara,40
 suplementos-guadalajara,28010,Suplementos en Guadalajara,89
 taekwondo-guadalajara,35761,Taekwondo en Guadalajara,40
@@ -755,6 +796,6 @@ zumba-guadalajara,28013,Zumba en Guadalajara,32
 gimnasios-24-horas-guadalajara,40170,Gimnasios abiertos 24 horas en Guadalajara,6
 gimnasios-con-alberca-guadalajara,40171,Gimnasios con alberca en Guadalajara,13
 reserva-en-linea-guadalajara,42803,Clases con reserva en línea en Guadalajara,7
-totalpass-guadalajara,40172,Dónde usar TotalPass en Guadalajara,550
+totalpass-guadalajara,40172,Dónde usar TotalPass en Guadalajara,557
 wellhub-guadalajara,40173,Dónde usar Wellhub en Guadalajara,95
 fitpass-guadalajara,40174,Dónde usar Fitpass en Guadalajara,296
