@@ -53,6 +53,7 @@
 {"osm_id": "node/13204275801", "lat": 20.5458773, "lng": -100.3834654, "tags": {"addr:housenumber": "10415", "addr:postcode": "76087", "addr:street": "Luis Pasteur", "contact:instagram": "cronospasteur", "leisure": "sports_centre", "name": "Cronos Pasteur"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "node/13596613753", "lat": 20.5076993, "lng": -100.40654, "tags": {"brand": "Anytime Fitness", "brand:wikidata": "Q4778364", "leisure": "fitness_centre", "name": "Anytime Fitness", "opening_hours": "24/7"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "node/13996499101", "lat": 20.6012141, "lng": -100.4568664, "tags": {"check_date": "2026-07-07", "leisure": "sports_centre", "name": "Canchas Don Benito"}, "metro_rango": "8", "metropoli": "Querétaro"}
+{"osm_id": "node/14424677955", "lat": 20.6408939, "lng": -100.4178026, "tags": {"brand": "Smart Fit", "brand:wikidata": "Q30930959", "leisure": "fitness_centre", "name": "Smart Fit"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/221375151", "lat": 20.6178461, "lng": -100.3942111, "tags": {"building": "yes", "leisure": "swimming_pool", "name": "alberca Queretaro 2000", "name:en": "Pool Queretaro 2000", "name:es": "alberca Queretaro 2000", "sport": "swimming"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/221375167", "lat": 20.6174908, "lng": -100.3966861, "tags": {"leisure": "sports_centre", "name": "Tennis"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/230720856", "lat": 20.4649631, "lng": -100.630122, "tags": {"leisure": "water_park", "name": "Balneario Mary", "sport": "swimming"}, "metro_rango": "8", "metropoli": "Querétaro"}
@@ -88,3 +89,4 @@
 {"osm_id": "way/1544695436", "lat": 20.5106684, "lng": -100.4001143, "tags": {"leisure": "sports_centre", "name": "CASA CLUB NARANJOS", "sport": "swimming"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/1551382080", "lat": 20.606282, "lng": -100.4049474, "tags": {"leisure": "sports_centre", "name": "Parque Las Peñas"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/1561095512", "lat": 20.5534209, "lng": -100.4453315, "tags": {"building": "yes", "leisure": "fitness_centre", "name": "GIMNASIO"}, "metro_rango": "8", "metropoli": "Querétaro"}
+{"osm_id": "way/1587153488", "lat": 20.5840494, "lng": -100.3779775, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva Joséfa Ortiz de Domínguez"}, "metro_rango": "8", "metropoli": "Querétaro"}

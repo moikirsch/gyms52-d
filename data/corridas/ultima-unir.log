@@ -1,14 +1,14 @@
-wp_id recuperados de la bitácora: 32
-Por retirar de WordPress: 0
-Base: 43782 lugares | Google: 26609 | OSM nuevos: 1783 | OSM completan: 1520 | fuentes nuevas: {'smartfit': 166, 'anytime': 59, 'sportsworld': 10, 'sportcity': 4, 'crossfit': 26, 'hyrox': 176, 'totalpass': 4676, 'fitpass': 432} | fuentes completan: {'smartfit': 313, 'anytime': 57, 'sportsworld': 38, 'sportcity': 20, 'crossfit': 25, 'hyrox': 104, 'totalpass': 3453, 'fitpass': 2454} | DENUE nuevos: 10045 | DENUE genéricos fuera: 2787 | descartados Google: 4972
+wp_id recuperados de la bitácora: 19
+Por retirar de WordPress: 3
+Base: 43782 lugares | Google: 26609 | OSM nuevos: 1781 | OSM completan: 1528 | fuentes nuevas: {'smartfit': 166, 'anytime': 59, 'sportsworld': 10, 'sportcity': 4, 'crossfit': 26, 'hyrox': 176, 'totalpass': 4676, 'fitpass': 432} | fuentes completan: {'smartfit': 313, 'anytime': 57, 'sportsworld': 38, 'sportcity': 20, 'crossfit': 25, 'hyrox': 104, 'totalpass': 3453, 'fitpass': 2454} | DENUE nuevos: 10047 | DENUE genéricos fuera: 2787 | descartados Google: 4972
 tipo_lugar
-Gimnasio               18495
-Gimnasio de combate     6176
+Gimnasio               18493
+Gimnasio de combate     6177
 Estudio                 5252
-Escuela de danza        4330
-Tienda                  3818
+Escuela de danza        4329
+Tienda                  3819
 Club deportivo          2211
-Deportivo público       1277
+Deportivo público       1278
 Box                     1242
 Centro acuático          788
 Muro de escalada         193

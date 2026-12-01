@@ -7,4 +7,3 @@
 {"osm_id": "way/1472837046", "lat": 16.7492734, "lng": -93.1009097, "tags": {"leisure": "sports_centre", "name": "Instituto del Deporte del Estado de Chiapas"}, "metro_rango": "25", "metropoli": "Tuxtla Gutiérrez"}
 {"osm_id": "way/1473196067", "lat": 16.7605195, "lng": -93.0858369, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva ISSTECH"}, "metro_rango": "25", "metropoli": "Tuxtla Gutiérrez"}
 {"osm_id": "way/1473930679", "lat": 16.753446, "lng": -93.0717376, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva Patria Nueva"}, "metro_rango": "25", "metropoli": "Tuxtla Gutiérrez"}
-{"osm_id": "way/1547093786", "lat": 16.7371697, "lng": -93.0649429, "tags": {"amenity": "dojo", "building": "yes", "name": "MOODUK KWAN GOLDEN FENIX", "sport": "taekwondo"}, "metro_rango": "25", "metropoli": "Tuxtla Gutiérrez"}
