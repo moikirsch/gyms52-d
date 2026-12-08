@@ -74,6 +74,7 @@
 {"osm_id": "way/711541467", "lat": 20.6126986, "lng": -100.4046143, "tags": {"leisure": "sports_centre", "name": "Alberca", "sport": "swimming"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/713049454", "lat": 20.5466673, "lng": -100.444479, "tags": {"addr:city": "Corregidora", "addr:postcode": "76190", "addr:street": "Avenida Fray Eulalio Hernández Rivera", "fee": "no", "leisure": "sports_centre", "name": "Unidad Deportiva EL PUEBLITO", "operator": "Municipio de Corregidora", "operator:type": "government", "sport": "soccer;tennis;basketball;swimming;athletics;american_football;running;hockey", "wheelchair": "yes"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/765805699", "lat": 20.7018856, "lng": -100.4421755, "tags": {"leisure": "sports_centre", "name": "Auditorio", "operator": "Facultad de Ciencias Naturales"}, "metro_rango": "8", "metropoli": "Querétaro"}
+{"osm_id": "way/765805703", "lat": 20.699239, "lng": -100.4467481, "tags": {"leisure": "sports_centre", "name": "Gimansio del campus"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/765805706", "lat": 20.6995204, "lng": -100.4471951, "tags": {"leisure": "sports_centre", "name": "Unidad deportiva"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/800810389", "lat": 20.5481942, "lng": -100.4021303, "tags": {"fee": "yes", "leisure": "sports_centre", "name": "Tu: Polideportivo Candiles", "sport": "swimming;yoga;paddle_tennis"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/800876145", "lat": 20.549113, "lng": -100.4037084, "tags": {"fee": "no", "leisure": "sports_centre", "name": "Deportivo Candiles"}, "metro_rango": "8", "metropoli": "Querétaro"}
@@ -90,3 +91,4 @@
 {"osm_id": "way/1551382080", "lat": 20.606282, "lng": -100.4049474, "tags": {"leisure": "sports_centre", "name": "Parque Las Peñas"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/1561095512", "lat": 20.5534209, "lng": -100.4453315, "tags": {"building": "yes", "leisure": "fitness_centre", "name": "GIMNASIO"}, "metro_rango": "8", "metropoli": "Querétaro"}
 {"osm_id": "way/1587153488", "lat": 20.5840494, "lng": -100.3779775, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva Joséfa Ortiz de Domínguez"}, "metro_rango": "8", "metropoli": "Querétaro"}
+{"osm_id": "way/1590855048", "lat": 20.6496788, "lng": -100.4792818, "tags": {"addr:street": "Prolongación Bernardo Quintana", "building": "yes", "leisure": "fitness_centre", "name": "Rally Fit"}, "metro_rango": "8", "metropoli": "Querétaro"}
