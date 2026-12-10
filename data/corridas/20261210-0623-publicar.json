@@ -1,0 +1,9 @@
+{
+ "publicados": 4998,
+ "adoptados": 0,
+ "pendientes_antes": 5771,
+ "errores": [
+  "Protein Club Well-Being: 404 {\"code\":\"rest_no_route\",\"message\":\"No se ha encontrado ninguna ruta que coincida con la URL y el m\\u00e9todo de la solicitud.\",\"data\":{\"status\":404}}",
+  "Shala Libre Yoga: 500 {\"code\":\"internal_server_error\",\"message\":\"<p>Ha habido un error cr\\u00edtico en esta web.<\\/p><p><a href=\\\"https:\\/\\/wordpress.org\\/documentation\\/article\\/faq"
+ ]
+}
