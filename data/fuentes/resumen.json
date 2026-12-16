@@ -3,12 +3,12 @@
   "anytime": {
    "total_fuente": 189,
    "por_estatus": {
-    "abierto": 122,
-    "preventa": 13,
+    "abierto": 123,
+    "preventa": 12,
     "próximamente": 54
    },
    "ok": true,
-   "exportados": 122,
+   "exportados": 123,
    "descartados": 0,
    "segundos": 0.4,
    "peticiones": 1,
@@ -38,7 +38,7 @@
     "tipo": 0,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "sportsworld": {
    "zonas": 25,
@@ -76,14 +76,14 @@
     "tipo": 100,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "sportcity": {
    "total_fuente": 26,
    "ok": true,
    "exportados": 24,
    "descartados": 2,
-   "segundos": 5.2,
+   "segundos": 5.1,
    "peticiones": 6,
    "llenado_pct": {
     "fuente": 100,
@@ -111,15 +111,15 @@
     "tipo": 100,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "crossfit": {
-   "total_fuente": 58,
+   "total_fuente": 57,
    "ok": true,
-   "exportados": 57,
+   "exportados": 56,
    "descartados": 1,
-   "segundos": 58.3,
-   "peticiones": 59,
+   "segundos": 57.3,
+   "peticiones": 58,
    "llenado_pct": {
     "fuente": 100,
     "id_fuente": 100,
@@ -132,7 +132,7 @@
     "estado": 91,
     "cp": 100,
     "telefono": 88,
-    "sitio_web": 42,
+    "sitio_web": 43,
     "url_fuente": 100,
     "horario_osm": 0,
     "cadena": 0,
@@ -146,15 +146,15 @@
     "tipo": 100,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "smartfit": {
-   "proximamente": 21,
+   "proximamente": 19,
    "total_fuente": 530,
    "ok": true,
-   "exportados": 509,
+   "exportados": 511,
    "descartados": 0,
-   "segundos": 66.6,
+   "segundos": 68.6,
    "peticiones": 67,
    "llenado_pct": {
     "fuente": 100,
@@ -179,20 +179,20 @@
     "precio_fuente_url": 100,
     "foto": 100,
     "estatus": 100,
-    "tipo": 39,
+    "tipo": 38,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "hyrox": {
    "celdas": 139,
    "truncadas": 0,
-   "total_fuente": 393,
-   "fuera_de_mexico": 89,
+   "total_fuente": 398,
+   "fuera_de_mexico": 91,
    "ok": true,
-   "exportados": 304,
+   "exportados": 307,
    "descartados": 0,
-   "segundos": 138.2,
+   "segundos": 141.6,
    "peticiones": 139,
    "llenado_pct": {
     "fuente": 100,
@@ -205,7 +205,7 @@
     "ciudad": 100,
     "estado": 20,
     "cp": 100,
-    "telefono": 60,
+    "telefono": 61,
     "sitio_web": 0,
     "url_fuente": 100,
     "horario_osm": 0,
@@ -215,41 +215,41 @@
     "instalaciones": 0,
     "mensualidad_desde": 0,
     "precio_fuente_url": 0,
-    "foto": 27,
+    "foto": 29,
     "estatus": 100,
     "tipo": 100,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "fitpass": {
    "ciudades": 18,
    "por_ciudad": {
     "ACAPULCO": 7,
+    "CUERNAVACA": 47,
     "CANCUN": 71,
-    "CUERNAVACA": 46,
-    "LOS CABOS": 12,
-    "LEON": 33,
-    "GDL": 305,
+    "CDMX": 1423,
     "MAZATLAN": 0,
-    "MERIDA": 78,
-    "MONTERREY": 183,
-    "CDMX": 1417,
-    "QUERETARO": 340,
-    "PUERTO VALLARTA": 4,
+    "LOS CABOS": 12,
+    "LEON": 39,
+    "GDL": 305,
     "PLAYA DEL CARMEN": 12,
-    "SAN LUIS POTOSI": 20,
     "PUEBLA": 331,
+    "MERIDA": 78,
+    "MONTERREY": 178,
     "SAN MIGUEL DE ALLENDE": 4,
+    "SAN LUIS POTOSI": 20,
+    "PUERTO VALLARTA": 4,
+    "QUERETARO": 342,
     "TIJUANA": 8,
     "TOLUCA": 116
    },
-   "total_fuente": 2987,
-   "virtuales": 46,
+   "total_fuente": 2997,
+   "virtuales": 47,
    "ok": true,
-   "exportados": 2940,
+   "exportados": 2949,
    "descartados": 1,
-   "segundos": 4.6,
+   "segundos": 4.5,
    "peticiones": 19,
    "llenado_pct": {
     "fuente": 100,
@@ -277,22 +277,22 @@
     "tipo": 100,
     "planes": 0
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   },
   "totalpass": {
-   "urls_sitemap": 8695,
-   "pendientes_nuevos": 39,
-   "pendientes_viejos": 0,
-   "leidas_esta_corrida": 39,
+   "urls_sitemap": 8725,
+   "pendientes_nuevos": 51,
+   "pendientes_viejos": 7920,
+   "leidas_esta_corrida": 7000,
    "errores_pagina": 0,
-   "404": 0,
-   "retirados_del_sitemap": 17,
-   "cobertura_cache": "8695/8695",
+   "404": 3,
+   "retirados_del_sitemap": 21,
+   "cobertura_cache": "8725/8725",
    "ok": true,
-   "exportados": 8686,
+   "exportados": 8716,
    "descartados": 1,
-   "segundos": 9.5,
-   "peticiones": 40,
+   "segundos": 1750.5,
+   "peticiones": 7001,
    "llenado_pct": {
     "fuente": 100,
     "id_fuente": 100,
@@ -319,12 +319,12 @@
     "tipo": 100,
     "planes": 100
    },
-   "fecha": "2026-12-10T01:04:24Z"
+   "fecha": "2026-12-16T20:00:43Z"
   }
  },
- "actualizado": "2026-12-10T01:04:24Z",
+ "actualizado": "2026-12-16T20:00:43Z",
  "ultima_corrida": {
-  "fecha": "2026-12-10T01:04:24Z",
+  "fecha": "2026-12-16T20:00:43Z",
   "fuentes": [
    "smartfit",
    "anytime",
