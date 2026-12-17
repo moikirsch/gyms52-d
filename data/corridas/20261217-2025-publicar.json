@@ -1,0 +1,9 @@
+{
+ "publicados": 4998,
+ "adoptados": 0,
+ "pendientes_antes": 5803,
+ "errores": [
+  "Protein Club Well-Being: 404 {\"code\":\"rest_no_route\",\"message\":\"No se ha encontrado ninguna ruta que coincida con la URL y el m\\u00e9todo de la solicitud.\",\"data\":{\"status\":404}}",
+  "Studio Pilates Red: 502 <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xh"
+ ]
+}
