@@ -343,3 +343,5 @@ wp_id,nombre,place_id,motivo,retirado_el
 23681,Conectados Spa,totalpass:conectados-spa,no es fitness: spa y terapias holísticas,
 23699,Model Art Spa Palmira,totalpass:model-art-spa-palmira,no es fitness: spa,
 23707,Silk Skin Cuernavaca,totalpass:silk-skin-cuernavaca,no es fitness: clínica de depilación láser,
+25661,Clínica Beaunit,totalpass:clinica-beaunit,"no es fitness: clínica (nombre y perfil en TotalPass, sin clases de ejercicio encontradas)",
+25671,AXA Keralty Hermosillo,totalpass:axa-keralty-hermosillo,no es fitness: clínica médica de AXA Keralty,
