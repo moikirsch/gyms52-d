@@ -1,0 +1,22 @@
+{
+ "publicados": 4985,
+ "adoptados": 0,
+ "pendientes_antes": 5787,
+ "errores": [
+  "Protein Club Well-Being: 404 {\"code\":\"rest_no_route\",\"message\":\"No se ha encontrado ninguna ruta que coincida con la URL y el m\\u00e9todo de la solicitud.\",\"data\":{\"status\":404}}",
+  "Vibes Studio: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Linco Fit Club: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Vidabell: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Kali Oaxaca Wall: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Motion Fitness Center: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Cardio Fitness: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Mr. O Gym: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "CLUB DE BOXEO ROJO ARBOLEDA: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "CLUB DE BOXEO ROJO XOXOCOTLAN: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Vive GYM Madero: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Ritmo y Sabor Universidad: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Studio Ocho: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Vive GYM Reforma: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is",
+  "Metanoia Studio: 500 {\"code\":\"db_update_error\",\"message\":\"No se ha podido actualizar la entrada en la base de datos.\",\"data\":{\"status\":500},\"additional_data\":[\"The MariaDB server is"
+ ]
+}
