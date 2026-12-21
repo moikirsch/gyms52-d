@@ -14,6 +14,7 @@
 {"osm_id": "node/14177373614", "lat": 32.6241331, "lng": -115.4973765, "tags": {"amenity": "dojo", "name": "TaeKwonDo"}, "metro_rango": "14", "metropoli": "Mexicali"}
 {"osm_id": "node/14275526985", "lat": 32.6646136, "lng": -115.5093414, "tags": {"addr:city": "Calexico", "addr:postcode": "92231", "addr:state": "CA", "addr:street": "West 2nd Street", "brand": "Pro Image Sports", "brand:wikidata": "Q127273063", "name": "Pro Image Sports", "shop": "sports"}, "metro_rango": "14", "metropoli": "Mexicali"}
 {"osm_id": "node/14295065501", "lat": 32.6487352, "lng": -115.3821584, "tags": {"leisure": "fitness_centre", "name": "Casa Club Puerta de Alcalá"}, "metro_rango": "14", "metropoli": "Mexicali"}
+{"osm_id": "node/14502882740", "lat": 32.6499937, "lng": -115.5295043, "tags": {"leisure": "fitness_centre", "name": "Nitrox Gym"}, "metro_rango": "14", "metropoli": "Mexicali"}
 {"osm_id": "way/108123161", "lat": 32.6327977, "lng": -115.4397629, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva"}, "metro_rango": "14", "metropoli": "Mexicali"}
 {"osm_id": "way/170997869", "lat": 32.6562889, "lng": -115.4625055, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva Industrial", "sport": "swimming"}, "metro_rango": "14", "metropoli": "Mexicali"}
 {"osm_id": "way/194026634", "lat": 32.6340108, "lng": -115.4412286, "tags": {"building": "yes", "leisure": "sports_centre", "name": "Gimnasio Universitario", "sport": "gymnastics"}, "metro_rango": "14", "metropoli": "Mexicali"}

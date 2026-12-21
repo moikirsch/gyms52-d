@@ -13,6 +13,7 @@
 {"osm_id": "node/12310137086", "lat": 18.8469568, "lng": -97.1119495, "tags": {"leisure": "fitness_station", "name": "Equipos de Gimnasio", "sport": "fitness"}, "metro_rango": "28", "metropoli": "Córdoba"}
 {"osm_id": "node/13294561170", "lat": 18.8995446, "lng": -97.0000544, "tags": {"leisure": "fitness_centre", "name": "INFINITY"}, "metro_rango": "28", "metropoli": "Córdoba"}
 {"osm_id": "node/14184021001", "lat": 19.1754645, "lng": -97.0735227, "tags": {"addr:postcode": "75098", "leisure": "sports_centre", "name": "Complejo deportivo Tizapa"}, "metro_rango": "28", "metropoli": "Córdoba"}
+{"osm_id": "node/14500634531", "lat": 19.0751527, "lng": -97.0406796, "tags": {"leisure": "sports_hall", "name": "Infinity Gym"}, "metro_rango": "28", "metropoli": "Córdoba"}
 {"osm_id": "way/300720988", "lat": 18.9676458, "lng": -96.7216236, "tags": {"leisure": "sports_centre", "name": "Campo América"}, "metro_rango": "28", "metropoli": "Córdoba"}
 {"osm_id": "way/313211208", "lat": 18.8605678, "lng": -97.0966858, "tags": {"leisure": "sports_centre", "name": "Unidad Deportiva SNTSS"}, "metro_rango": "28", "metropoli": "Córdoba"}
 {"osm_id": "way/366057521", "lat": 18.8962841, "lng": -96.9974759, "tags": {"addr:city": "Fortin", "addr:housename": "Unidad Deportiva Fortin", "addr:postcode": "94470", "addr:street": "Calle 3", "leisure": "sports_centre", "name": "Unidad Deportiva Eliezer Morales", "opening_hours": "09:00-21:00", "source": "survey", "sport": "basketball;soccer;volleyball;tennis"}, "metro_rango": "28", "metropoli": "Córdoba"}
