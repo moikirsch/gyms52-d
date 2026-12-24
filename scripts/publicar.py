@@ -101,6 +101,9 @@ def main():
         pendientes = pendientes[pendientes.metro_rango.isin([x.strip() for x in a.metros.split(",")])]
     hoy = dt.date.today().isoformat()
     hechos, errores, adoptados = 0, [], 0
+    # campos que se vaciaron en la base (ligas.py): lo vacío no se envía, así que estos se borran aparte
+    ruta_lim = os.path.join(RAIZ, "data", "limpiar.csv")
+    lim = pd.read_csv(ruta_lim, dtype=str).fillna("") if a.actualizar and os.path.exists(ruta_lim) else pd.DataFrame(columns=["wp_id", "campo", "limpiado_el"])
     huerfanos = {}
     if not a.actualizar and len(pendientes):
         huerfanos = huerfanos_por_titulo(s, url, set(base.wp_id) - {""})
@@ -142,6 +145,9 @@ def main():
         destino = f"{url}/wp-json/geodir/v2/lugares" + (f"/{r.wp_id}" if a.actualizar else "")
         if a.actualizar:
             cuerpo.pop("status", None)
+        por_limpiar = lim[(lim.wp_id == r.wp_id) & (lim.limpiado_el == "")]
+        for c in por_limpiar.campo:
+            cuerpo.setdefault(c, "")
         try:
             resp = s.post(destino, json=cuerpo, timeout=90)
             if resp.status_code in (200, 201):
@@ -150,6 +156,11 @@ def main():
                     base.at[i, "publicado_el"] = hoy
                     registrar_wp_id(r.place_id, base.at[i, "wp_id"], r.nombre)
                 base.at[i, "pendiente_sync"] = ""
+                for k, c in por_limpiar.campo.items():
+                    if not cuerpo[c] and resp.json().get(c):
+                        errores.append(f"{r.nombre}: {c} no se borró en WordPress")
+                    else:
+                        lim.at[k, "limpiado_el"] = hoy
                 if foto_nueva:
                     base.at[i, "foto_subida"] = "1"
                 hechos += 1
@@ -163,6 +174,8 @@ def main():
             base.to_csv(ruta, index=False)
         time.sleep(0.4)
     base.to_csv(ruta, index=False)
+    if len(lim):
+        lim.to_csv(ruta_lim, index=False)
     os.makedirs(os.path.join(RAIZ, "data", "corridas"), exist_ok=True)
     nombre = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M") + "-publicar.json"
     json.dump({"publicados": hechos, "adoptados": adoptados, "pendientes_antes": len(pendientes), "errores": errores[:30]},

@@ -17,7 +17,7 @@ from collections import defaultdict
 
 import pandas as pd
 
-from comun import foto_valida, restaurar_wp_ids, DISC_SECUNDARIAS, es_cancha, sin_acentos, titulo, clasificar, distancia_m, horario_osm, limpiar_nombre, nombre_denue, similitud, slug, TIPOS_VALIDOS
+from comun import foto_valida, restaurar_wp_ids, DISC_SECUNDARIAS, es_cancha, sin_acentos, titulo, clasificar, distancia_m, horario_osm, liga_red, limpiar_nombre, nombre_denue, similitud, slug, TIPOS_VALIDOS
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Qué significa haber aparecido en una sola búsqueda (solo se usa si el nombre no dice nada)
@@ -230,6 +230,7 @@ def main():
             for red, url in (("instagram", "https://www.instagram.com/"), ("facebook", "https://www.facebook.com/")):
                 if extra[red] and not extra[red].startswith("http"):
                     extra[red] = url + extra[red].lstrip("@/")
+                extra[red] = liga_red(red, extra[red])
             if extra["sitio_web"] and not extra["sitio_web"].startswith("http"):
                 extra["sitio_web"] = "https://" + extra["sitio_web"]
             k = pareja(o["lat"], o["lng"], nombre, 80)
@@ -273,6 +274,8 @@ def main():
             nombre = limpiar_nombre(o.get("nombre", ""))
             if not nombre or es_cancha(nombre):
                 continue
+            if fuente == "totalpass" and re.match(r"DVP-HML-\d+", nombre):
+                continue  # cuentas de prueba de TotalPass para sus integraciones; si un día traen su nombre real, entran solas
             if fuente == "fitpass" and re.search(r"belleza|est[eé]tica|u[ñn]as|spa\b|masaje|barber|anniversary|evento|nutri[oó]log", sin_acentos(nombre + " " + o.get("tipo", "")), re.I):
                 continue  # Fitpass mezcla servicios que no son lugares para entrenar
             fid = f"{fuente}:{o.get('id_fuente', '')}"
@@ -408,6 +411,8 @@ def main():
         r["publicado_el"] = ant.get("publicado_el", "")
         if r["wp_id"]:
             wp_usados.add(r["wp_id"])
+        if ant.get("sitio_web") and re.fullmatch(r"(https?://)?(www\.)?[^./]*/?", r["sitio_web"]):
+            r["sitio_web"] = ant["sitio_web"]  # DENUE trae dominios cortados ("www.fitclub"): vale el ya corregido
         for c in ("sitio_web", "telefono", "correo"):
             if not r[c] and ant.get(c):
                 r[c] = ant[c]
@@ -452,7 +457,7 @@ def main():
             base[red] = ""
         es_red = base.sitio_web.astype(str).str.lower().str.contains(dominio, regex=False)
         vacia = es_red & (base[red] == "")
-        base.loc[vacia, red] = base.loc[vacia, "sitio_web"].str.split("?").str[0]
+        base.loc[vacia, red] = base.loc[vacia, "sitio_web"].map(lambda u, red=red: liga_red(red, u))
         base.loc[es_red, "sitio_web"] = ""
     sin_nombre = base.nombre.astype(str).str.replace(r"\W", "", regex=True).str.len().lt(2) & (base.wp_id == "")
     if sin_nombre.any():
