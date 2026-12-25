@@ -15,7 +15,7 @@ import re
 
 import pandas as pd
 
-from comun import horario_osm, sin_acentos
+from comun import horario_osm, liga_red, sin_acentos
 from unir import con_opiniones, descripcion
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,6 +58,8 @@ def limpio(campo, v):
         return v.lower() if re.fullmatch(r"[^@\s]+@[^@\s]+\.[a-z]{2,}", v.lower()) else ""
     if not v.startswith("http"):
         v = "https://" + v.lstrip("/")
+    if campo in ("instagram", "facebook", "tiktok"):
+        return liga_red(campo, v).rstrip("/")
     return v.split("?")[0].rstrip("/")
 
 
