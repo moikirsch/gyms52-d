@@ -274,7 +274,7 @@ def main():
             nombre = limpiar_nombre(o.get("nombre", ""))
             if not nombre or es_cancha(nombre):
                 continue
-            if fuente == "totalpass" and re.match(r"DVP-HML-\d+", nombre):
+            if fuente == "totalpass" and re.match(r"DVP-HML-\d+|\d+TTP - |.*\bpruebas?\b", nombre, re.I):
                 continue  # cuentas de prueba de TotalPass para sus integraciones; si un día traen su nombre real, entran solas
             if fuente == "fitpass" and re.search(r"belleza|est[eé]tica|u[ñn]as|spa\b|masaje|barber|anniversary|evento|nutri[oó]log", sin_acentos(nombre + " " + o.get("tipo", "")), re.I):
                 continue  # Fitpass mezcla servicios que no son lugares para entrenar
