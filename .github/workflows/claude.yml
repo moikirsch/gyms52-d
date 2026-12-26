@@ -28,7 +28,9 @@ jobs:
       - name: Aplicar lo de Claude
         run: |
           mkdir -p data/corridas
-          cd scripts && python aplicar_claude.py 2>&1 | tee ../data/corridas/ultima-claude.log
+          cd scripts
+          python ligas.py 2>&1 | tee ../data/corridas/ultima-ligas.log
+          python aplicar_claude.py 2>&1 | tee ../data/corridas/ultima-claude.log
       - name: Subir a WordPress
         if: always()
         env:

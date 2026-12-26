@@ -14,7 +14,7 @@ import re
 from urllib.parse import urlparse
 
 import pandas as pd
-from comun import sin_acentos
+from comun import liga_red, sin_acentos
 import requests
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,9 +46,10 @@ def _parecido(handle, nombre, dominio):
 
 def perfil(regex, texto, base_url, nombre="", dominio=""):
     vistos = []
+    red = base_url.split(".")[1]
     for m in regex.finditer(texto):
         h = m.group(1).strip("/.")
-        if h.lower() in NO_PERFIL or h.lower().startswith(("profile.php", "pages")) or h in vistos:
+        if h.lower() in NO_PERFIL or h.lower().startswith("pages") or h in vistos or not liga_red(red, base_url + h):
             continue
         vistos.append(h)
     if not vistos:
@@ -108,7 +109,7 @@ def main():
         for red, dominio in (("instagram", "instagram.com"), ("facebook", "facebook.com"), ("tiktok", "tiktok.com")):
             if dominio in host:
                 if not r[red]:
-                    base.at[i, red] = r.sitio_web.split("?")[0]
+                    base.at[i, red] = liga_red(red, r.sitio_web)
                 base.at[i, "sitio_web"] = ""
                 base.at[i, "pendiente_sync"] = "1"
                 movidos += 1

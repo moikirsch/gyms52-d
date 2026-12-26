@@ -7,6 +7,7 @@ import json
 import os
 import re
 import unicodedata
+from urllib.parse import urlparse
 
 RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUTA_WP_IDS = os.path.join(RAIZ_REPO, "data", "wp_ids.csv")
@@ -329,3 +330,41 @@ RE_ENTRENA = re.compile(r"gimnasio|gym|fitness|box\b|crossfit|pesas|funcional|en
 def es_cancha(nombre):
     n = sin_acentos(nombre or "")
     return bool(RE_CANCHA.search(n)) and not RE_ENTRENA.search(n)
+
+
+# ---------------------------------------------------------------- ligas de redes sociales
+# Primer segmento de la ruta que no es la cuenta de un lugar: botones de compartir, widgets y
+# las cuentas de las plataformas con las que se hizo el sitio (Wix, BUQ, WhatsApp).
+NO_CUENTA = {
+    "facebook": {"", "2008", "brand", "business", "buqmx", "dialog", "domainmarketcom", "externalhit_uatext.php",
+                 "help", "home.php", "https", "login", "plugins", "policies", "privacy", "share.php", "sharer",
+                 "sharer.php", "slot", "tr", "watch", "wix", "wixespanol"},
+    "instagram": {"", "accounts", "brand", "direct", "domainmarketcom", "https", "instagramforreplacement",
+                  "invites", "legal", "slot", "whatsapp", "wix"},
+    "tiktok": {"", "@https", "@slot", "@wix"},
+}
+
+
+def liga_red(red, url):
+    """Liga de una red social sin parámetros de rastreo, o "" si no lleva a la cuenta de un lugar.
+    facebook.com/profile.php conserva su id: sin él la liga está rota."""
+    # algunas fuentes pegan dos ligas o dejan espacios: se queda la primera de esa red
+    url = re.sub(r"(?:%20)+(?=https?:|\(|/?$)", " ", url or "")
+    m = re.search(rf"https?://(?:[a-z\-]+\.)*(?:{red}|fb)\.(?:com|me)(?:/\S*)?", url, re.I)
+    if not m or re.match(r"\s+(?!https?:|[/(])\S", url[m.end():]):
+        return ""  # de otra red, o con el nombre de la cuenta cortado
+    url = m.group(0)
+    p = urlparse(url)
+    partes = [x for x in p.path.split("/") if x]
+    cuenta = partes[0].lower() if partes else ""
+    if red == "facebook":
+        if cuenta == "profile.php":
+            num = re.search(r"(?:^|&)id=(\d{6,})", p.query)
+            return f"https://www.facebook.com/profile.php?id={num.group(1)}" if num else ""
+        if cuenta == "people" and len(partes) < 3:
+            return ""
+    if red == "instagram" and cuenta == "stories":
+        return f"https://www.instagram.com/{partes[1]}" if len(partes) > 1 else ""
+    if cuenta in NO_CUENTA.get(red, ()):
+        return ""
+    return url.split("?")[0]
