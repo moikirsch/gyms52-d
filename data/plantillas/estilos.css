@@ -171,3 +171,11 @@ body.home h1.wp-block-blockstrap-blockstrap-widget-heading{font-family:'Archivo'
 @media (max-width:412px){body.home h1.wp-block-blockstrap-blockstrap-widget-heading{min-height:4.2em;}}
 /* Contraste de tipo, ciudad y horario en las tarjetas */
 .geodir_post_meta.text-muted,.geodir_post_meta .text-muted{color:#545C6B !important;}
+.geodir-post .geodir-post-meta-container,body.home .geodir-post-meta-container{color:#545C6B;}
+/* Buscador de la portada en teléfono: el botón reserva su lugar antes de que llegue el ícono y no salta a otro renglón */
+@media (max-width:575.98px){
+  body.home .geodir-search > [data-rule-key="s"]{flex:1 1 100% !important;}
+  body.home .geodir-search > .gd-search-field-near{flex:1 1 60% !important;min-width:0;}
+  body.home .geodir-search > div:has(.geodir_submit_search){flex:0 0 52px !important;width:52px;}
+  body.home .geodir_submit_search{min-height:47px;padding-left:0 !important;padding-right:0 !important;}
+}
