@@ -3,7 +3,7 @@ gimnasios-acapulco,27480,Gimnasios en Acapulco,171
 baile-fitness-acapulco,46919,Baile fitness en Acapulco,22
 box-acapulco,46920,Box en Acapulco,15
 combate-acapulco,46921,Combate en Acapulco,17
-funcional-acapulco,38699,Funcional en Acapulco,7
+funcional-acapulco,27481,Funcional en Acapulco,7
 natacion-acapulco,46922,Natación en Acapulco,12
 pilates-mat-acapulco,46923,Pilates mat en Acapulco,6
 suplementos-acapulco,46924,Suplementos en Acapulco,11
@@ -77,7 +77,7 @@ pilates-reformer-chihuahua,27522,Pilates reformer en Chihuahua,6
 ropa-deportiva-chihuahua,46948,Ropa deportiva en Chihuahua,20
 suplementos-chihuahua,46949,Suplementos en Chihuahua,11
 tenis-chihuahua,46950,Tenis en Chihuahua,7
-yoga-chihuahua,38701,Yoga en Chihuahua,30
+yoga-chihuahua,27523,Yoga en Chihuahua,30
 totalpass-chihuahua,40052,Dónde usar TotalPass en Chihuahua,52
 wellhub-chihuahua,48420,Dónde usar Wellhub en Chihuahua,14
 totalpass-ciudad-guzman,48504,Dónde usar TotalPass en Ciudad Guzmán,6
@@ -455,7 +455,7 @@ totalpass-merida,40103,Dónde usar TotalPass en Mérida,114
 wellhub-merida,48424,Dónde usar Wellhub en Mérida,6
 fitpass-merida,40104,Dónde usar Fitpass en Mérida,74
 totalpass-nuevo-laredo,40105,Dónde usar TotalPass en Nuevo Laredo,9
-gimnasios-oaxaca,38710,Gimnasios en Oaxaca,8
+gimnasios-oaxaca,27732,Gimnasios en Oaxaca,8
 funcional-oaxaca,46994,Funcional en Oaxaca,6
 totalpass-oaxaca,40106,Dónde usar TotalPass en Oaxaca,19
 gimnasios-pachuca,27733,Gimnasios en Pachuca,22
@@ -510,7 +510,7 @@ gimnasios-puerto-vallarta,27771,Gimnasios en Puerto Vallarta,8
 totalpass-puerto-vallarta,40114,Dónde usar TotalPass en Puerto Vallarta,11
 gimnasios-queretaro,27772,Gimnasios en Querétaro,611
 baile-fitness-queretaro,27773,Baile fitness en Querétaro,162
-ballet-queretaro,40115,Ballet en Querétaro,7
+ballet-queretaro,27774,Ballet en Querétaro,7
 barre-queretaro,27775,Barre en Querétaro,60
 boulder-queretaro,38718,Boulder en Querétaro,11
 box-queretaro,27777,Box en Querétaro,91
@@ -622,7 +622,7 @@ pilates-mat-tampico,27838,Pilates mat en Tampico,21
 ropa-deportiva-tampico,47017,Ropa deportiva en Tampico,11
 suplementos-tampico,47018,Suplementos en Tampico,24
 taekwondo-tampico,47019,Taekwondo en Tampico,19
-yoga-tampico,38724,Yoga en Tampico,28
+yoga-tampico,27839,Yoga en Tampico,28
 zumba-tampico,27840,Zumba en Tampico,18
 totalpass-tampico,40133,Dónde usar TotalPass en Tampico,49
 wellhub-tampico,48509,Dónde usar Wellhub en Tampico,28
@@ -636,7 +636,7 @@ baile-fitness-tijuana,27845,Baile fitness en Tijuana,72
 barre-tijuana,27846,Barre en Tijuana,14
 box-tijuana,27847,Box en Tijuana,69
 combate-tijuana,38725,Combate en Tijuana,40
-crossfit-tijuana,38726,CrossFit en Tijuana,13
+crossfit-tijuana,27848,CrossFit en Tijuana,13
 funcional-tijuana,27849,Funcional en Tijuana,8
 indoor-cycling-tijuana,27850,Indoor cycling en Tijuana,23
 karate-tijuana,38727,Karate en Tijuana,17
