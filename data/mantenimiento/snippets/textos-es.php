@@ -41,12 +41,16 @@ if ( ! function_exists( 'g52_textos_es' ) ) {
 
 // Los nombres de los campos de UsersWP están guardados en la base, no en las traducciones.
 add_action( 'template_redirect', function () {
-	if ( is_admin() || ! is_page() ) {
+	if ( is_admin() || is_feed() ) {
 		return;
 	}
 	$acceso = is_page( array( 'login', 'register', 'forgot', 'reset', 'change' ) );
 	ob_start( function ( $html ) use ( $acceso ) {
-		$html = str_replace( '</i>Share:</span>', '</i>Compartir:</span>', $html );
+		$html = str_replace(
+			array( '</i>Share:</span>', 'alt="Featured image"' ),
+			array( '</i>Compartir:</span>', 'alt="Foto del lugar"' ),
+			$html
+		);
 		if ( ! $acceso ) {
 			return $html;
 		}
@@ -69,3 +73,11 @@ add_action( 'template_redirect', function () {
 		return $html;
 	} );
 }, 2 );
+
+// El horario de hoy llega por el AJAX rápido de GeoDirectory, que no carga este código: se traduce en el navegador.
+// De paso, las ligas de ícono de las categorías reciben un nombre para lectores de pantalla.
+add_action( 'wp_footer', function () {
+	?>
+<script id="g52-textos">(function(){function h(){document.querySelectorAll(".gd-bh-slot-r").forEach(function(e){if(e.textContent.trim()==="Closed"){e.textContent="Cerrado"}})}document.querySelectorAll("a.gd-cptcat-cat-left:not([aria-label])").forEach(function(a){var c=a.closest(".card-body"),t=c&&c.querySelector(".gd-cptcat-cat-right a");if(t&&t.textContent.trim()){a.setAttribute("aria-label",t.textContent.trim())}});h();if(window.jQuery){jQuery(document).on("ajaxComplete",h)}})();</script>
+	<?php
+}, 99 );

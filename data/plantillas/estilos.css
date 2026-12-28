@@ -164,3 +164,10 @@ img[src*="placeholder_photo"],img[src*="fb-share"]{opacity:0 !important;}
 @media (min-width:1200px){.g52-footer > *{max-width:1116px !important;}}
 @media (min-width:1400px){.g52-footer > *{max-width:1296px !important;}}
 .g52-footer p a{text-decoration:underline;text-underline-offset:3px;}
+/* Título de la portada: fuentes de respaldo con el mismo ancho que Archivo, para que nada se mueva al cargar */
+@font-face{font-family:'Archivo Respaldo';font-style:italic;font-weight:900;src:local('Arial Bold Italic'),local('Arial-BoldItalicMT'),local('Liberation Sans Bold Italic'),local('LiberationSans-BoldItalic');size-adjust:133%;}
+@font-face{font-family:'Archivo Respaldo Android';font-style:italic;font-weight:900;src:local('Roboto Black Italic'),local('Roboto-BlackItalic'),local('Roboto Bold'),local('Roboto');size-adjust:149%;}
+body.home h1.wp-block-blockstrap-blockstrap-widget-heading{font-family:'Archivo','Archivo Respaldo','Archivo Respaldo Android',Poppins,system-ui,sans-serif !important;}
+@media (max-width:412px){body.home h1.wp-block-blockstrap-blockstrap-widget-heading{min-height:4.2em;}}
+/* Contraste de tipo, ciudad y horario en las tarjetas */
+.geodir_post_meta.text-muted,.geodir_post_meta .text-muted{color:#545C6B !important;}
