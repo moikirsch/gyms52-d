@@ -1,1 +1,1 @@
-{"sitekit": {"desde": "2026-10-01", "hasta": "2026-11-13"}}
+{"snippets": [{"nombre": "Gyms +52: textos en español", "archivo": "textos-es.php", "desc": "Acceso, registro, horario de hoy y compartir", "activo": true, "probar": [20835]}, {"nombre": "Gyms +52: velocidad", "archivo": "velocidad.php", "desc": "Difiere anuncios y analítica, íconos sin bloqueo, scripts al pie y precargas", "activo": true, "probar": [20835]}]}

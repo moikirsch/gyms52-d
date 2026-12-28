@@ -154,4 +154,13 @@ img[src*="placeholder_photo"],img[src*="fb-share"]{opacity:0 !important;}
 .wpcf7-form .wpcf7-submit:hover{background:#1F6FD1;color:#FFFFFF;}
 .wpcf7-not-valid-tip{font-size:13px;font-weight:400;margin-top:4px;}
 .wpcf7-response-output{border-radius:10px;font-size:14px;margin:12px 0 0 !important;}
-
+/* ===== G52 REVISION 2026-12-27 ===== */
+/* Carrusel en teléfono: flechas centradas en la tarjeta (el margen inferior las dejaba sin altura) */
+@media (max-width:767.98px){.carousel.slide > .carousel-control-prev,.carousel.slide > .carousel-control-next,.geodir-posts-carousel .carousel-control-prev,.geodir-posts-carousel .carousel-control-next{margin-bottom:0 !important;}}
+/* Contraste de los conteos en las categorías */
+.gd-cptcat-ul .gd-cptcat-count.text-muted{color:#545C6B !important;}
+/* Pie alineado con el resto de la página */
+@media (min-width:992px){.g52-footer > *{max-width:936px !important;margin-left:auto !important;margin-right:auto !important;}}
+@media (min-width:1200px){.g52-footer > *{max-width:1116px !important;}}
+@media (min-width:1400px){.g52-footer > *{max-width:1296px !important;}}
+.g52-footer p a{text-decoration:underline;text-underline-offset:3px;}
