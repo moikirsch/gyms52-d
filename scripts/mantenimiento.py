@@ -146,6 +146,17 @@ FORM_REPORTAR = """<label>Tu nombre
 
 [submit "Enviar reporte"]"""
 
+MENSAJES_REPORTAR = {
+    "mail_sent_ok": "Gracias. Recibimos tu reporte y lo vamos a revisar.",
+    "mail_sent_ng": "No se pudo enviar tu reporte. Intenta de nuevo en unos minutos.",
+    "validation_error": "Revisa los campos marcados e intenta de nuevo.",
+    "spam": "No se pudo enviar tu reporte. Intenta de nuevo en unos minutos.",
+    "invalid_required": "Llena este campo.",
+    "invalid_too_long": "El texto es demasiado largo.",
+    "invalid_too_short": "El texto es demasiado corto.",
+    "invalid_email": "Escribe un correo válido.",
+}
+
 
 def formulario_reportar(s, url, destino, anota):
     r = s.get(f"{url}/wp-json/wp/v2/plugins/contact-form-7/wp-contact-form-7", params={"context": "edit"}, timeout=60)
@@ -161,6 +172,7 @@ def formulario_reportar(s, url, destino, anota):
         "title": "Reportar un error",
         "locale": "es_MX",
         "form": FORM_REPORTAR,
+        "messages": MENSAJES_REPORTAR,
         "mail": {
             "active": True,
             "recipient": destino,

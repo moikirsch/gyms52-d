@@ -75,7 +75,7 @@ def cuerpo_guia(titulo_corto, metro, filas, ligas, tope, hoy, frase=""):
     n = len(filas)
     mes = f"{MESES[hoy.month - 1]} de {hoy.year}"
     tipos = filas.tipo_lugar.value_counts()
-    tipo_txt = ", ".join(f"{c} {PLURAL.get(t, t.lower())}" for t, c in tipos.head(3).items())
+    tipo_txt = ", ".join(f"{c} {PLURAL.get(t, t.lower()) if c > 1 else t.lower()}" for t, c in tipos.head(3).items())
     frase = frase or f"lugares de {titulo_corto.lower()}"
     intro = (f"<p>Encontramos {n} {frase} en {metro}: {tipo_txt}. "
              f"Cada uno tiene su ficha con dirección, mapa, horario, redes y, cuando hay suficientes reseñas, lo que dice la gente.</p>"

@@ -31,6 +31,7 @@ if ( ! function_exists( 'g52_textos_es' ) ) {
 			'Share to LinkedIn'   => 'Compartir en LinkedIn',
 			'Share via Email'     => 'Compartir por correo',
 			'Featured image'      => 'Foto del lugar',
+			'No listings found which match your selection.' => 'No encontramos lugares con esa búsqueda.',
 		);
 		return isset( $mapa[ $texto ] ) ? $mapa[ $texto ] : $traduccion;
 	}
@@ -51,6 +52,25 @@ add_action( 'template_redirect', function () {
 			array( '</i>Compartir:</span>', 'alt="Foto del lugar"' ),
 			$html
 		);
+		// Botones para compartir.
+		$html = str_replace(
+			array( '</i> Twitter</a>', '</i> Linkedin</a>', '</i> Copy Link</a>', 'URL Copied to Clipboard', 'subject=Check+this+out%21+-+', 'body=I+thought+you+might+be+interested+in+this%3A+' ),
+			array( '</i> X</a>', '</i> LinkedIn</a>', '</i> Copiar liga</a>', 'Liga copiada', 'subject=Mira+este+lugar%3A+', 'body=Pens%C3%A9+que+te+puede+interesar%3A+' ),
+			$html
+		);
+		// Búsquedas sin resultados y totales con coma.
+		$html = preg_replace(
+			'#No se encontraron listados que coincidan con tu selección\.\s*¿Falta algo\?\s*¿Por qué no <a ([^>]*)>agregar un listado\?</a>#u',
+			'No encontramos lugares con esa búsqueda. Prueba con otra ciudad o disciplina, o <a $1>agrega el lugar que falta</a>.',
+			$html
+		) ?? $html;
+		$html = preg_replace_callback(
+			'#(\d+) a (\d+) de (\d{4,})(?=\s*<)#',
+			function ( $m ) {
+				return number_format( (int) $m[1] ) . ' a ' . number_format( (int) $m[2] ) . ' de ' . number_format( (int) $m[3] );
+			},
+			$html
+		) ?? $html;
 		if ( ! $acceso ) {
 			return $html;
 		}
@@ -73,6 +93,10 @@ add_action( 'template_redirect', function () {
 		return $html;
 	} );
 }, 2 );
+
+// La dirección de la ficha lleva ciudad y estado, no solo calle y código postal.
+add_filter( 'geodir_show_city_in_address', '__return_true' );
+add_filter( 'geodir_show_region_in_address', '__return_true' );
 
 // El horario de hoy llega por el AJAX rápido de GeoDirectory, que no carga este código: se traduce en el navegador.
 // De paso, las ligas de ícono de las categorías reciben un nombre para lectores de pantalla.
